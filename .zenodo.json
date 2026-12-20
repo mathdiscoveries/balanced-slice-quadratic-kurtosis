@@ -1,0 +1,63 @@
+{
+  "title": "Sharp Kurtosis of Quadratic Forms on the Balanced Sign Slice (Lean 4 Formalization)",
+  "upload_type": "software",
+  "description": "Standalone pure-kernel Lean 4 (v4.35.0 + Mathlib v4.35.0) formalization proving the sharp kurtosis upper bound E[Q(X)^4] / E[Q(X)^2]^2 <= M_4 / M_2^2 and exact equality characterization for centered quadratic forms Q on the uniform balanced sign slice of length 2m for every integer m >= 4. Includes Challenge.lean, Solution.lean, comparator.json, 6 proof modules, Verify.lean axiom audit, and Sanity.lean non-vacuity and calibration tests. Standard axioms only, zero sorry in proofs, zero native_decide. Generated and checked by AI systems. No human mathematician has yet refereed the proof.",
+  "creators": [
+    {
+      "name": "Hughes, Tyler B.",
+      "orcid": "0000-0001-6221-9014"
+    }
+  ],
+  "license": "apache-2.0",
+  "related_identifiers": [
+    {
+      "identifier": "https://mathdiscoveries.org/results/balanced-slice-quadratic-kurtosis",
+      "relation": "isSupplementTo",
+      "scheme": "url"
+    },
+    {
+      "identifier": "10.37236/4567",
+      "relation": "references",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.1214/22-ejp749",
+      "relation": "references",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.1145/3519935.3520040",
+      "relation": "references",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "arXiv:1507.02713",
+      "relation": "references",
+      "scheme": "arxiv"
+    },
+    {
+      "identifier": "arXiv:1706.00751",
+      "relation": "references",
+      "scheme": "arxiv"
+    },
+    {
+      "identifier": "https://doi.org/10.4086/toc.2025.v021a002",
+      "relation": "references",
+      "resource_type": "publication-article"
+    },
+    {
+      "identifier": "https://doi.org/10.1016/0167-7152(87)90005-8",
+      "relation": "references",
+      "resource_type": "publication-article"
+    }
+  ],
+  "keywords": [
+    "Lean 4",
+    "Mathlib",
+    "formalization",
+    "Boolean slice",
+    "quadratic forms",
+    "kurtosis",
+    "hypercontractivity"
+  ]
+}

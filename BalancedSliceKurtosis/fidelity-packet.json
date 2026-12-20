@@ -1,0 +1,147 @@
+{
+  "definitions": [
+    {
+      "kind": "def",
+      "name": "BalancedSliceKurtosis.balancedSlice",
+      "type": "(m : ℕ) → Finset (Fin (2 * m) → ℝ)",
+      "value": "fun (m : ℕ) => {x ∈ Fintype.piFinset fun (x : Fin (2 * m)) => {-1, 1} | ∑ i : Fin (2 * m), x i = 0}"
+    },
+    {
+      "cast_targets": [
+        "Nat.cast : ℕ → ℝ"
+      ],
+      "equations": [
+        {
+          "cast_targets": [
+            "Nat.cast : ℕ → ℝ"
+          ],
+          "name": "BalancedSliceKurtosis.centeredQuadForm.eq_1",
+          "statement": "∀ (m : ℕ) (a : Fin (2 * m) → Fin (2 * m) → ℝ) (x : Fin (2 * m) → ℝ), BalancedSliceKurtosis.centeredQuadForm m a x = ∑ i : Fin (2 * m), ∑ j : Fin (2 * m) with i < j, a i j * (x i * x j + 1 / (2 * (↑m : ℝ) - 1))"
+        }
+      ],
+      "kind": "def",
+      "name": "BalancedSliceKurtosis.centeredQuadForm",
+      "type": "(m : ℕ) → (Fin (2 * m) → Fin (2 * m) → ℝ) → (Fin (2 * m) → ℝ) → ℝ",
+      "value": "fun (m : ℕ) (a : Fin (2 * m) → Fin (2 * m) → ℝ) (x : Fin (2 * m) → ℝ) =>\n  ∑ i : Fin (2 * m), ∑ j : Fin (2 * m) with i < j, a i j * (x i * x j + 1 / (2 * ↑m - 1))",
+      "value_typed": "fun (m : ℕ) (a : Fin (2 * m) → Fin (2 * m) → ℝ) (x : Fin (2 * m) → ℝ) =>\n  ∑ i : Fin (2 * m), ∑ j : Fin (2 * m) with i < j, a i j * (x i * x j + 1 / (2 * (↑m : ℝ) - 1))"
+    },
+    {
+      "cast_targets": [
+        "Nat.cast : ℕ → ℝ"
+      ],
+      "kind": "def",
+      "name": "BalancedSliceKurtosis.extremalMoment",
+      "type": "ℕ → ℕ → ℝ",
+      "value": "fun (m r : ℕ) =>\n  (∑ k ∈ Finset.range (m + 1), ↑(m.choose k) ^ 2 * BalancedSliceKurtosis.sliceBlockVal m k ^ r) / ↑((2 * m).choose m)",
+      "value_typed": "fun (m r : ℕ) =>\n  (∑ k ∈ Finset.range (m + 1), (↑(m.choose k) : ℝ) ^ 2 * BalancedSliceKurtosis.sliceBlockVal m k ^ r) /\n    (↑((2 * m).choose m) : ℝ)"
+    },
+    {
+      "cast_targets": [
+        "Nat.cast : ℕ → ℝ"
+      ],
+      "kind": "def",
+      "name": "BalancedSliceKurtosis.halfSliceQuad",
+      "type": "(m : ℕ) → Finset (Fin (2 * m)) → (Fin (2 * m) → ℝ) → ℝ",
+      "value": "fun (m : ℕ) (S : Finset (Fin (2 * m))) (x : Fin (2 * m) → ℝ) => (∑ i ∈ S, x i) ^ 2 - ↑m ^ 2 / (2 * ↑m - 1)",
+      "value_typed": "fun (m : ℕ) (S : Finset (Fin (2 * m))) (x : Fin (2 * m) → ℝ) => (∑ i ∈ S, x i) ^ 2 - (↑m : ℝ) ^ 2 / (2 * (↑m : ℝ) - 1)"
+    },
+    {
+      "cast_targets": [
+        "Nat.cast : ℕ → ℝ"
+      ],
+      "kind": "def",
+      "name": "BalancedSliceKurtosis.sliceBlockVal",
+      "type": "ℕ → ℕ → ℝ",
+      "value": "fun (m k : ℕ) => (2 * ↑k - ↑m) ^ 2 - ↑m ^ 2 / (2 * ↑m - 1)",
+      "value_typed": "fun (m k : ℕ) => (2 * (↑k : ℝ) - (↑m : ℝ)) ^ 2 - (↑m : ℝ) ^ 2 / (2 * (↑m : ℝ) - 1)"
+    },
+    {
+      "cast_targets": [
+        "Nat.cast : ℕ → ℝ"
+      ],
+      "kind": "def",
+      "name": "BalancedSliceKurtosis.sliceExpect",
+      "type": "(m : ℕ) → ((Fin (2 * m) → ℝ) → ℝ) → ℝ",
+      "value": "fun (m : ℕ) (f : (Fin (2 * m) → ℝ) → ℝ) =>\n  (∑ x ∈ BalancedSliceKurtosis.balancedSlice m, f x) / ↑(BalancedSliceKurtosis.balancedSlice m).card",
+      "value_typed": "fun (m : ℕ) (f : (Fin (2 * m) → ℝ) → ℝ) =>\n  (∑ x ∈ BalancedSliceKurtosis.balancedSlice m, f x) / (↑(BalancedSliceKurtosis.balancedSlice m).card : ℝ)"
+    }
+  ],
+  "footguns": [
+    {
+      "declaration": "BalancedSliceKurtosis.balanced_slice_quadratic_kurtosis_eq_iff",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Real"
+      ],
+      "kind": "division_operator"
+    },
+    {
+      "declaration": "BalancedSliceKurtosis.balanced_slice_quadratic_kurtosis_le",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Real"
+      ],
+      "kind": "division_operator"
+    },
+    {
+      "declaration": "BalancedSliceKurtosis.centeredQuadForm",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Real"
+      ],
+      "kind": "division_operator"
+    },
+    {
+      "declaration": "BalancedSliceKurtosis.extremalMoment",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Real"
+      ],
+      "kind": "division_operator"
+    },
+    {
+      "declaration": "BalancedSliceKurtosis.halfSliceQuad",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Real"
+      ],
+      "kind": "division_operator"
+    },
+    {
+      "declaration": "BalancedSliceKurtosis.sliceBlockVal",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Real"
+      ],
+      "kind": "division_operator"
+    },
+    {
+      "declaration": "BalancedSliceKurtosis.sliceExpect",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Real"
+      ],
+      "kind": "division_operator"
+    }
+  ],
+  "kind": "fidelity-packet",
+  "schema_version": 1,
+  "spec_module": "Challenge",
+  "theorems": [
+    {
+      "name": "BalancedSliceKurtosis.balanced_slice_quadratic_kurtosis_eq_iff",
+      "statement": "∀ {m : ℕ}, 4 ≤ m → ∀ (a : Fin (2 * m) → Fin (2 * m) → ℝ), (0 < BalancedSliceKurtosis.sliceExpect m fun (x : Fin (2 * m) → ℝ) => BalancedSliceKurtosis.centeredQuadForm m a x ^ 2) → ((BalancedSliceKurtosis.sliceExpect m fun (x : Fin (2 * m) → ℝ) => BalancedSliceKurtosis.centeredQuadForm m a x ^ 4) / (BalancedSliceKurtosis.sliceExpect m fun (x : Fin (2 * m) → ℝ) => BalancedSliceKurtosis.centeredQuadForm m a x ^ 2) ^ 2 = BalancedSliceKurtosis.extremalMoment m 4 / BalancedSliceKurtosis.extremalMoment m 2 ^ 2 ↔ ∃ (S : Finset (Fin (2 * m))) (c : ℝ), S.card = m ∧ c ≠ 0 ∧ ∀ x ∈ BalancedSliceKurtosis.balancedSlice m, BalancedSliceKurtosis.centeredQuadForm m a x = c * BalancedSliceKurtosis.halfSliceQuad m S x)",
+      "statement_sha256": "b5332b3797d1d196f97373df5b727b91d5920b5b2cd6391623991074245725b0"
+    },
+    {
+      "name": "BalancedSliceKurtosis.balanced_slice_quadratic_kurtosis_le",
+      "statement": "∀ {m : ℕ}, 4 ≤ m → ∀ (a : Fin (2 * m) → Fin (2 * m) → ℝ), (0 < BalancedSliceKurtosis.sliceExpect m fun (x : Fin (2 * m) → ℝ) => BalancedSliceKurtosis.centeredQuadForm m a x ^ 2) → (BalancedSliceKurtosis.sliceExpect m fun (x : Fin (2 * m) → ℝ) => BalancedSliceKurtosis.centeredQuadForm m a x ^ 4) / (BalancedSliceKurtosis.sliceExpect m fun (x : Fin (2 * m) → ℝ) => BalancedSliceKurtosis.centeredQuadForm m a x ^ 2) ^ 2 ≤ BalancedSliceKurtosis.extremalMoment m 4 / BalancedSliceKurtosis.extremalMoment m 2 ^ 2",
+      "statement_sha256": "f8fe059b0ba14ddff148115c503345a2064b788c0a230f18337b076f99919f5b"
+    },
+    {
+      "name": "BalancedSliceKurtosis.extremalMoment_two_pos",
+      "statement": "∀ {m : ℕ}, 4 ≤ m → 0 < BalancedSliceKurtosis.extremalMoment m 2",
+      "statement_sha256": "69987b58520cb82251789549b9b980cc42e14198f9c3b0cbd2abc172447c4807"
+    }
+  ]
+}

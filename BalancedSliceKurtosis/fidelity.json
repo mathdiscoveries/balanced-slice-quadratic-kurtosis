@@ -1,0 +1,94 @@
+{
+  "schema_version": 2,
+  "discipline": "pure-math",
+  "spec_module": "Challenge",
+  "target": "BalancedSliceKurtosis",
+  "sources_sha256": "edc84ec90e58fe3fea5f030d4ab3f1e9cc185f468957d2c42b26defed230404b",
+  "claims": [
+    {
+      "claim_id": "extremalMoment_two_pos",
+      "informal_statement": "For every integer m >= 4, the extremal second moment M_2 is strictly positive.",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "is_main": false,
+      "lean_theorem": "BalancedSliceKurtosis.extremalMoment_two_pos",
+      "lean_statement_sha256": "69987b58520cb82251789549b9b980cc42e14198f9c3b0cbd2abc172447c4807",
+      "witness_coverage": "required",
+      "nonvacuous_witness": "BalancedSliceKurtosis.extremalMoment_two_pos_nonvacuous"
+    },
+    {
+      "claim_id": "balanced_slice_quadratic_kurtosis_le",
+      "informal_statement": "For every integer m >= 4 and every real centered quadratic form Q with E[Q(X)^2] > 0 on the uniform balanced sign slice of length 2m, E[Q(X)^4] / E[Q(X)^2]^2 <= M_4 / M_2^2.",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "is_main": true,
+      "lean_theorem": "BalancedSliceKurtosis.balanced_slice_quadratic_kurtosis_le",
+      "lean_statement_sha256": "f8fe059b0ba14ddff148115c503345a2064b788c0a230f18337b076f99919f5b",
+      "witness_coverage": "required",
+      "nonvacuous_witness": "BalancedSliceKurtosis.balanced_slice_quadratic_kurtosis_le_nonvacuous"
+    },
+    {
+      "claim_id": "balanced_slice_quadratic_kurtosis_eq_iff",
+      "informal_statement": "Under the same hypotheses, equality E[Q(X)^4] / E[Q(X)^2]^2 = M_4 / M_2^2 holds iff there exist a subset S of m coordinates and c != 0 such that Q(x) = c * ((sum_{i in S} x_i)^2 - m^2/(2m - 1)) for every x in the balanced sign slice.",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "is_main": true,
+      "lean_theorem": "BalancedSliceKurtosis.balanced_slice_quadratic_kurtosis_eq_iff",
+      "lean_statement_sha256": "b5332b3797d1d196f97373df5b727b91d5920b5b2cd6391623991074245725b0",
+      "witness_coverage": "required",
+      "nonvacuous_witness": "BalancedSliceKurtosis.balanced_slice_quadratic_kurtosis_eq_iff_nonvacuous"
+    }
+  ],
+  "footgun_signoffs": [
+    {
+      "declaration": "BalancedSliceKurtosis.balanced_slice_quadratic_kurtosis_eq_iff",
+      "kind": "division_operator",
+      "justification": "The equality compares real fourth moments divided by the respective squared second moments. The hypothesis gives E[Q²] > 0 and extremalMoment_two_pos gives M₂ > 0 before either direction of the equivalence, excluding equality from zero divisors."
+    },
+    {
+      "declaration": "BalancedSliceKurtosis.balanced_slice_quadratic_kurtosis_le",
+      "kind": "division_operator",
+      "justification": "Both divisions are real. The strict hypothesis gives A₂ = E[Q²] > 0 and extremalMoment_two_pos gives M₂ > 0 at this m. Squaring the full moments gives positive divisors A₂² and M₂²."
+    },
+    {
+      "declaration": "BalancedSliceKurtosis.centeredQuadForm",
+      "kind": "division_operator",
+      "justification": "The added reciprocal is real, with 2m−1 ≥ 7. For fixed i, summing xᵢxⱼ over j ≠ i gives −1 on the slice. Symmetry gives mean −1/(2m−1) per pair, so the plus sign centers the product."
+    },
+    {
+      "declaration": "BalancedSliceKurtosis.centeredQuadForm",
+      "kind": "nat_truncating_sub",
+      "justification": "The typed expression casts m to ℝ before forming 2m−1. The subtraction is real and the result is at least 7 in scope."
+    },
+    {
+      "declaration": "BalancedSliceKurtosis.extremalMoment",
+      "kind": "division_operator",
+      "justification": "Since m ≤ 2m, C(2m,m) is positive. The counts C(m,k)² for k = 0 through m sum to that divisor by partitioning the m positive positions between two halves. The entire sum is divided in ℝ."
+    },
+    {
+      "declaration": "BalancedSliceKurtosis.halfSliceQuad",
+      "kind": "division_operator",
+      "justification": "The divisor 2m−1 ≥ 7 is real. For |S| = m the expected squared sum is m − m(m−1)/(2m−1) = m²/(2m−1), exactly the subtracted quotient."
+    },
+    {
+      "declaration": "BalancedSliceKurtosis.halfSliceQuad",
+      "kind": "nat_truncating_sub",
+      "justification": "The cast of m makes 2m−1 real, and the quotient is subtracted from a real squared sum. A zero block sum at m = 4 yields −16/7, retaining the negative value."
+    },
+    {
+      "declaration": "BalancedSliceKurtosis.sliceBlockVal",
+      "kind": "division_operator",
+      "justification": "The correction divides the real square m² by 2m−1 ≥ 7. For k plus signs the block sum is 2k−m, and the correction is subtracted from its square."
+    },
+    {
+      "declaration": "BalancedSliceKurtosis.sliceBlockVal",
+      "kind": "nat_truncating_sub",
+      "justification": "Both k and m are real after casting. Thus at m = 4 and k = 0 the difference is −4 before squaring. The denominator subtraction and final subtraction are real too, giving −16/7 at m = 4 and k = 2."
+    },
+    {
+      "declaration": "BalancedSliceKurtosis.sliceExpect",
+      "kind": "division_operator",
+      "justification": "Each balanced vector corresponds to its m positive positions. The cardinality is therefore C(2m,m) > 0. Casting it to ℝ before division gives each vector equal weight."
+    }
+  ]
+}

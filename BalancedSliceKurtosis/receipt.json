@@ -1,0 +1,1316 @@
+{
+  "status": "PASS",
+  "verify_file": "BalancedSliceKurtosis/Verify.lean",
+  "declarations_verified": 55,
+  "axioms_stdout_sha256": "a13d8c38cdb66b22092d0f3798a8af428e48ffebba8dfbbccfef198b87b4dc80",
+  "kernel_bound": true,
+  "spec_footguns": [
+    {
+      "file": "Challenge.lean",
+      "line": 70,
+      "kind": "division_operator",
+      "declaration": "BalancedSliceKurtosis.balanced_slice_quadratic_kurtosis_eq_iff",
+      "snippet": "sliceExpect m (fun x => (centeredQuadForm m a x) ^ 4) /",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Real"
+      ],
+      "sources": [
+        "static",
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 60,
+      "kind": "division_operator",
+      "declaration": "BalancedSliceKurtosis.balanced_slice_quadratic_kurtosis_le",
+      "snippet": "sliceExpect m (fun x => (centeredQuadForm m a x) ^ 4) /",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Real"
+      ],
+      "sources": [
+        "static",
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 34,
+      "kind": "division_operator",
+      "declaration": "BalancedSliceKurtosis.centeredQuadForm",
+      "snippet": "a i j * (x i * x j + 1 / (2 * (m : ℝ) - 1))",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Real"
+      ],
+      "sources": [
+        "static",
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 34,
+      "kind": "nat_truncating_sub",
+      "declaration": "BalancedSliceKurtosis.centeredQuadForm",
+      "snippet": "a i j * (x i * x j + 1 / (2 * (m : ℝ) - 1))",
+      "details": [],
+      "sources": [
+        "static"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 43,
+      "kind": "division_operator",
+      "declaration": "BalancedSliceKurtosis.extremalMoment",
+      "snippet": "((Nat.choose m k : ℝ) ^ 2) * (sliceBlockVal m k) ^ r) /",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Real"
+      ],
+      "sources": [
+        "static",
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 49,
+      "kind": "division_operator",
+      "declaration": "BalancedSliceKurtosis.halfSliceQuad",
+      "snippet": "(∑ i ∈ S, x i) ^ 2 - (m : ℝ) ^ 2 / (2 * (m : ℝ) - 1)",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Real"
+      ],
+      "sources": [
+        "static",
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 49,
+      "kind": "nat_truncating_sub",
+      "declaration": "BalancedSliceKurtosis.halfSliceQuad",
+      "snippet": "(∑ i ∈ S, x i) ^ 2 - (m : ℝ) ^ 2 / (2 * (m : ℝ) - 1)",
+      "details": [],
+      "sources": [
+        "static"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 38,
+      "kind": "division_operator",
+      "declaration": "BalancedSliceKurtosis.sliceBlockVal",
+      "snippet": "(2 * (k : ℝ) - (m : ℝ)) ^ 2 - (m : ℝ) ^ 2 / (2 * (m : ℝ) - 1)",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Real"
+      ],
+      "sources": [
+        "static",
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 38,
+      "kind": "nat_truncating_sub",
+      "declaration": "BalancedSliceKurtosis.sliceBlockVal",
+      "snippet": "(2 * (k : ℝ) - (m : ℝ)) ^ 2 - (m : ℝ) ^ 2 / (2 * (m : ℝ) - 1)",
+      "details": [],
+      "sources": [
+        "static"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 28,
+      "kind": "division_operator",
+      "declaration": "BalancedSliceKurtosis.sliceExpect",
+      "snippet": "(∑ x ∈ balancedSlice m, f x) / ((balancedSlice m).card : ℝ)",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Real"
+      ],
+      "sources": [
+        "static",
+        "kernel"
+      ]
+    }
+  ],
+  "fidelity": {
+    "ok": true,
+    "file": "fidelity.json",
+    "schema_version": 2,
+    "strict": true,
+    "kernel_bound": true,
+    "total_claims": 3,
+    "exact_lean_claims": 3,
+    "lean_coverage_pct": 100.0,
+    "counts_by_fidelity": {
+      "exact": 3,
+      "weaker": 0,
+      "different": 0,
+      "unformalized": 0
+    },
+    "errors": []
+  },
+  "kernel_audit": {
+    "ok": true,
+    "theorem_types": {
+      "BalancedSliceKurtosis.extremalMoment_two_pos": "∀ {m : Nat}, instLENat.le 4 m → Real.instLT.lt 0 (BalancedSliceKurtosis.extremalMoment m 2)",
+      "BalancedSliceKurtosis.balanced_slice_quadratic_kurtosis_le": "∀ {m : Nat},   instLENat.le 4 m →     ∀ (a : Fin (instHMul.hMul 2 m) → Fin (instHMul.hMul 2 m) → Real),       Real.instLT.lt 0           (BalancedSliceKurtosis.sliceExpect m fun x =>             instHPow.hPow (BalancedSliceKurtosis.centeredQuadForm m a x) 2) →         Real.instLE.le           (instHDiv.hDiv             (BalancedSliceKurtosis.sliceExpect m fun x =>               instHPow.hPow (BalancedSliceKurtosis.centeredQuadForm m a x) 4)             (instHPow.hPow               (BalancedSliceKurtosis.sliceExpect m fun x =>                 instHPow.hPow (BalancedSliceKurtosis.centeredQuadForm m a x) 2)               2))           (instHDiv.hDiv (BalancedSliceKurtosis.extremalMoment m 4)             (instHPow.hPow (BalancedSliceKurtosis.extremalMoment m 2) 2))",
+      "BalancedSliceKurtosis.balanced_slice_quadratic_kurtosis_eq_iff": "∀ {m : Nat},   instLENat.le 4 m →     ∀ (a : Fin (instHMul.hMul 2 m) → Fin (instHMul.hMul 2 m) → Real),       Real.instLT.lt 0           (BalancedSliceKurtosis.sliceExpect m fun x =>             instHPow.hPow (BalancedSliceKurtosis.centeredQuadForm m a x) 2) →         Iff           (Eq             (instHDiv.hDiv               (BalancedSliceKurtosis.sliceExpect m fun x =>                 instHPow.hPow (BalancedSliceKurtosis.centeredQuadForm m a x) 4)               (instHPow.hPow                 (BalancedSliceKurtosis.sliceExpect m fun x =>                   instHPow.hPow (BalancedSliceKurtosis.centeredQuadForm m a x) 2)                 2))             (instHDiv.hDiv (BalancedSliceKurtosis.extremalMoment m 4)               (instHPow.hPow (BalancedSliceKurtosis.extremalMoment m 2) 2)))           (Exists fun S =>             Exists fun c =>               And (Eq S.card m)                 (And (Ne c 0)                   (∀ (x : Fin (instHMul.hMul 2 m) → Real),                     SetLike.instMembership.mem (BalancedSliceKurtosis.balancedSlice m) x →                       Eq (BalancedSliceKurtosis.centeredQuadForm m a x)                         (instHMul.hMul c (BalancedSliceKurtosis.halfSliceQuad m S x)))))",
+      "BalancedSliceKurtosis.mem_balancedSlice": "∀ {m : Nat} {x : Fin (instHMul.hMul 2 m) → Real},   Iff (SetLike.instMembership.mem (BalancedSliceKurtosis.balancedSlice m) x)     (And (∀ (i : Fin (instHMul.hMul 2 m)), Or (Eq (x i) (-1)) (Eq (x i) 1)) (Eq (Finset.univ.sum fun i => x i) 0))",
+      "BalancedSliceKurtosis.sq_eq_one_of_mem_balancedSlice": "∀ {m : Nat} {x : Fin (instHMul.hMul 2 m) → Real},   SetLike.instMembership.mem (BalancedSliceKurtosis.balancedSlice m) x →     ∀ (i : Fin (instHMul.hMul 2 m)), Eq (instHPow.hPow (x i) 2) 1",
+      "BalancedSliceKurtosis.sum_signOfSubset": "∀ (m : Nat) (P S : Finset (Fin (instHMul.hMul 2 m))),   Eq (S.sum fun i => BalancedSliceKurtosis.signOfSubset m P i)     (instHSub.hSub (instHMul.hMul 2 (Finset.instInter.inter P S).card.cast) S.card.cast)",
+      "BalancedSliceKurtosis.signOfSubset_mem_balancedSlice_iff": "∀ (m : Nat) (P : Finset (Fin (instHMul.hMul 2 m))),   Iff (SetLike.instMembership.mem (BalancedSliceKurtosis.balancedSlice m) (BalancedSliceKurtosis.signOfSubset m P))     (Eq P.card m)",
+      "BalancedSliceKurtosis.posSetOfSign_signOfSubset": "∀ (m : Nat) (P : Finset (Fin (instHMul.hMul 2 m))),   Eq (BalancedSliceKurtosis.posSetOfSign m (BalancedSliceKurtosis.signOfSubset m P)) P",
+      "BalancedSliceKurtosis.signOfSubset_posSetOfSign": "∀ {m : Nat} {x : Fin (instHMul.hMul 2 m) → Real},   SetLike.instMembership.mem (BalancedSliceKurtosis.balancedSlice m) x →     Eq (BalancedSliceKurtosis.signOfSubset m (BalancedSliceKurtosis.posSetOfSign m x)) x",
+      "BalancedSliceKurtosis.posSetOfSign_card": "∀ {m : Nat} {x : Fin (instHMul.hMul 2 m) → Real},   SetLike.instMembership.mem (BalancedSliceKurtosis.balancedSlice m) x →     Eq (BalancedSliceKurtosis.posSetOfSign m x).card m",
+      "BalancedSliceKurtosis.card_balancedSlice": "∀ (m : Nat), Eq (BalancedSliceKurtosis.balancedSlice m).card ((instHMul.hMul 2 m).choose m)",
+      "BalancedSliceKurtosis.sum_balancedSlice_eq_powersetCard": "∀ (m : Nat) (f : (Fin (instHMul.hMul 2 m) → Real) → Real),   Eq ((BalancedSliceKurtosis.balancedSlice m).sum fun x => f x)     ((Finset.powersetCard m Finset.univ).sum fun P => f (BalancedSliceKurtosis.signOfSubset m P))",
+      "BalancedSliceKurtosis.card_powersetCard_inter_eq": "∀ {m : Nat} {S : Finset (Fin (instHMul.hMul 2 m))},   Eq S.card m →     ∀ {k : Nat},       instLENat.le k m →         Eq (Finset.filter (fun P => Eq (Finset.instInter.inter P S).card k) (Finset.powersetCard m Finset.univ)).card           (instHPow.hPow (m.choose k) 2)",
+      "BalancedSliceKurtosis.sliceExpect_halfSliceQuad_pow": "∀ {m : Nat} {S : Finset (Fin (instHMul.hMul 2 m))},   Eq S.card m →     ∀ (r : Nat),       Eq (BalancedSliceKurtosis.sliceExpect m fun x => instHPow.hPow (BalancedSliceKurtosis.halfSliceQuad m S x) r)         (BalancedSliceKurtosis.extremalMoment m r)",
+      "BalancedSliceKurtosis.symmOffDiag_symm": "∀ (m : Nat) (a : Fin (instHMul.hMul 2 m) → Fin (instHMul.hMul 2 m) → Real) (i j : Fin (instHMul.hMul 2 m)),   Eq (BalancedSliceKurtosis.symmOffDiag m a i j) (BalancedSliceKurtosis.symmOffDiag m a j i)",
+      "BalancedSliceKurtosis.symmOffDiag_diag": "∀ (m : Nat) (a : Fin (instHMul.hMul 2 m) → Fin (instHMul.hMul 2 m) → Real) (i : Fin (instHMul.hMul 2 m)),   Eq (BalancedSliceKurtosis.symmOffDiag m a i i) 0",
+      "BalancedSliceKurtosis.centeredMatrix_symm": "∀ (m : Nat) (a : Fin (instHMul.hMul 2 m) → Fin (instHMul.hMul 2 m) → Real) (i j : Fin (instHMul.hMul 2 m)),   Eq (BalancedSliceKurtosis.centeredMatrix m a i j) (BalancedSliceKurtosis.centeredMatrix m a j i)",
+      "BalancedSliceKurtosis.centeredMatrix_diag": "∀ (m : Nat) (a : Fin (instHMul.hMul 2 m) → Fin (instHMul.hMul 2 m) → Real) (i : Fin (instHMul.hMul 2 m)),   Eq (BalancedSliceKurtosis.centeredMatrix m a i i) 0",
+      "BalancedSliceKurtosis.sum_shiftU": "∀ {m : Nat},   instLENat.le 4 m →     ∀ (a : Fin (instHMul.hMul 2 m) → Fin (instHMul.hMul 2 m) → Real),       Eq (Finset.univ.sum fun i => BalancedSliceKurtosis.shiftU m a i)         (Real.instNeg.neg (BalancedSliceKurtosis.shiftL m a))",
+      "BalancedSliceKurtosis.centeredMatrix_rowSum": "∀ {m : Nat},   instLENat.le 4 m →     ∀ (a : Fin (instHMul.hMul 2 m) → Fin (instHMul.hMul 2 m) → Real) (i : Fin (instHMul.hMul 2 m)),       Eq (Finset.univ.sum fun j => BalancedSliceKurtosis.centeredMatrix m a i j) 0",
+      "BalancedSliceKurtosis.sum_symm_eq_two_mul_upper": "∀ {n : Nat} (F : Fin n → Fin n → Real),   (∀ (i j : Fin n), Eq (F i j) (F j i)) →     (∀ (i : Fin n), Eq (F i i) 0) →       Eq (Finset.univ.sum fun i => Finset.univ.sum fun j => F i j)         (instHMul.hMul 2           (Finset.univ.sum fun i => (Finset.filter (fun j => instLTFin.lt i j) Finset.univ).sum fun j => F i j))",
+      "BalancedSliceKurtosis.sum_slice_kernel_offDiag": "∀ {m : Nat},   instLENat.le 4 m →     ∀ {x : Fin (instHMul.hMul 2 m) → Real},       SetLike.instMembership.mem (BalancedSliceKurtosis.balancedSlice m) x →         ∀ (i : Fin (instHMul.hMul 2 m)),           Eq             ((Finset.filter (fun j => Ne j i) Finset.univ).sum fun j =>               instHAdd.hAdd (instHMul.hMul (x i) (x j)) (instHDiv.hDiv 1 (instHSub.hSub (instHMul.hMul 2 m.cast) 1)))             0",
+      "BalancedSliceKurtosis.centeredQuadForm_eq_half_quad": "∀ {m : Nat},   instLENat.le 4 m →     ∀ (a : Fin (instHMul.hMul 2 m) → Fin (instHMul.hMul 2 m) → Real) {x : Fin (instHMul.hMul 2 m) → Real},       SetLike.instMembership.mem (BalancedSliceKurtosis.balancedSlice m) x →         Eq (BalancedSliceKurtosis.centeredQuadForm m a x)           (instHMul.hMul (1 / 2)             (Finset.univ.sum fun i =>               Finset.univ.sum fun j =>                 instHMul.hMul (instHMul.hMul (BalancedSliceKurtosis.centeredMatrix m a i j) (x i)) (x j)))",
+      "BalancedSliceKurtosis.matB_symm": "∀ {n : Nat} {A : Fin n → Fin n → Real},   (∀ (i j : Fin n), Eq (A i j) (A j i)) →     ∀ (i j : Fin n), Eq (BalancedSliceKurtosis.matB A i j) (BalancedSliceKurtosis.matB A j i)",
+      "BalancedSliceKurtosis.rowSq_eq_sum_sq": "∀ {n : Nat} {A : Fin n → Fin n → Real},   (∀ (i j : Fin n), Eq (A i j) (A j i)) →     ∀ (i : Fin n), Eq (BalancedSliceKurtosis.rowSq A i) (Finset.univ.sum fun j => instHPow.hPow (A i j) 2)",
+      "BalancedSliceKurtosis.matB_rowSum": "∀ {n : Nat} {A : Fin n → Fin n → Real},   (∀ (i : Fin n), Eq (Finset.univ.sum fun j => A i j) 0) →     ∀ (i : Fin n), Eq (Finset.univ.sum fun j => BalancedSliceKurtosis.matB A i j) 0",
+      "BalancedSliceKurtosis.invS_nonneg": "∀ {n : Nat} {A : Fin n → Fin n → Real},   (∀ (i j : Fin n), Eq (A i j) (A j i)) → Real.instLE.le 0 (BalancedSliceKurtosis.invS A)",
+      "BalancedSliceKurtosis.sliceV_pos": "∀ {m j : Nat}, instLENat.le j m → Real.instLT.lt 0 (BalancedSliceKurtosis.sliceV m j)",
+      "BalancedSliceKurtosis.sliceV_ratio_3_4": "∀ {m : Nat},   instLENat.le 4 m →     Eq (instHDiv.hDiv (BalancedSliceKurtosis.sliceV m 3) (BalancedSliceKurtosis.sliceV m 4))       (instHDiv.hDiv (instHSub.hSub (instHMul.hMul 2 m.cast) 7) (instHSub.hSub (instHMul.hMul 2 m.cast) 6))",
+      "BalancedSliceKurtosis.sliceV_ratio_2_3": "∀ {m : Nat},   instLENat.le 4 m →     Eq (instHDiv.hDiv (BalancedSliceKurtosis.sliceV m 2) (BalancedSliceKurtosis.sliceV m 3))       (instHDiv.hDiv (instHSub.hSub (instHMul.hMul 2 m.cast) 5) (instHSub.hSub (instHMul.hMul 2 m.cast) 4))",
+      "BalancedSliceKurtosis.sliceExpect_quad_sq": "∀ {m : Nat},   instLENat.le 4 m →     ∀ {A : Fin (instHMul.hMul 2 m) → Fin (instHMul.hMul 2 m) → Real},       (∀ (i j : Fin (instHMul.hMul 2 m)), Eq (A i j) (A j i)) →         (∀ (i : Fin (instHMul.hMul 2 m)), Eq (A i i) 0) →           (∀ (i : Fin (instHMul.hMul 2 m)), Eq (Finset.univ.sum fun j => A i j) 0) →             Eq               (BalancedSliceKurtosis.sliceExpect m fun x =>                 instHPow.hPow                   (instHMul.hMul (1 / 2)                     (Finset.univ.sum fun i =>                       Finset.univ.sum fun j => instHMul.hMul (instHMul.hMul (A i j) (x i)) (x j)))                   2)               (instHDiv.hDiv (instHMul.hMul (BalancedSliceKurtosis.sliceV m 2) (BalancedSliceKurtosis.invS A)) 2)",
+      "BalancedSliceKurtosis.sliceExpect_quad_pow_four_div": "∀ {m : Nat},   instLENat.le 4 m →     ∀ {A : Fin (instHMul.hMul 2 m) → Fin (instHMul.hMul 2 m) → Real},       (∀ (i j : Fin (instHMul.hMul 2 m)), Eq (A i j) (A j i)) →         (∀ (i : Fin (instHMul.hMul 2 m)), Eq (A i i) 0) →           (∀ (i : Fin (instHMul.hMul 2 m)), Eq (Finset.univ.sum fun j => A i j) 0) →             have d := instHSub.hSub (instHMul.hMul 2 m.cast) 6;             Eq               (instHDiv.hDiv                 (BalancedSliceKurtosis.sliceExpect m fun x =>                   instHPow.hPow                     (instHMul.hMul (1 / 2)                       (Finset.univ.sum fun i =>                         Finset.univ.sum fun j => instHMul.hMul (instHMul.hMul (A i j) (x i)) (x j)))                     4)                 (BalancedSliceKurtosis.sliceV m 4))               (instHSub.hSub                 (instHAdd.hAdd                   (instHSub.hSub                     (instHAdd.hAdd (instHMul.hMul (3 / 4) (instHPow.hPow (BalancedSliceKurtosis.invS A) 2))                       (instHMul.hMul 3 (BalancedSliceKurtosis.invU A)))                     (instHMul.hMul (instHAdd.hAdd 6 (instHDiv.hDiv 12 d)) (BalancedSliceKurtosis.invR A)))                   (instHMul.hMul                     (instHAdd.hAdd 2                       (instHDiv.hDiv (instHMul.hMul 8 (instHAdd.hAdd d 5)) (instHMul.hMul d (instHAdd.hAdd d 2))))                     (BalancedSliceKurtosis.invF A)))                 (instHMul.hMul (instHDiv.hDiv 24 d) (BalancedSliceKurtosis.invT A)))",
+      "BalancedSliceKurtosis.errJ_nonneg": "∀ {n : Nat} (A : Fin n → Fin n → Real), Real.instLE.le 0 (BalancedSliceKurtosis.errJ A)",
+      "BalancedSliceKurtosis.errJ_eq": "∀ {n : Nat},   instLTNat.lt 0 n →     ∀ (A : Fin n → Fin n → Real),       Eq (BalancedSliceKurtosis.errJ A)         (instHSub.hSub (BalancedSliceKurtosis.invR A)           (instHDiv.hDiv (instHPow.hPow (BalancedSliceKurtosis.invS A) 2) n.cast))",
+      "BalancedSliceKurtosis.errH_nonneg": "∀ {n : Nat} (A : Fin n → Fin n → Real), Real.instLE.le 0 (BalancedSliceKurtosis.errH A)",
+      "BalancedSliceKurtosis.errW_nonneg": "∀ {n : Nat} (A : Fin n → Fin n → Real), Real.instLE.le 0 (BalancedSliceKurtosis.errW A)",
+      "BalancedSliceKurtosis.errH_eq": "∀ {n : Nat},   instLENat.le 8 n →     ∀ {A : Fin n → Fin n → Real},       (∀ (i j : Fin n), Eq (A i j) (A j i)) →         (∀ (i : Fin n), Eq (A i i) 0) →           (∀ (i : Fin n), Eq (Finset.univ.sum fun j => A i j) 0) →             Eq (BalancedSliceKurtosis.errH A)               (instHSub.hSub                 (instHAdd.hAdd                   (instHSub.hSub                     (instHAdd.hAdd (instHSub.hSub (BalancedSliceKurtosis.invR A) (BalancedSliceKurtosis.invF A))                       (instHMul.hMul 2 (BalancedSliceKurtosis.invT A)))                     (instHDiv.hDiv                       (instHAdd.hAdd                         (instHSub.hSub (instHSub.hSub (BalancedSliceKurtosis.invU A) (BalancedSliceKurtosis.invR A))                           (instHMul.hMul 4 (BalancedSliceKurtosis.invT A)))                         (instHMul.hMul 4 (BalancedSliceKurtosis.invF A)))                       (instHSub.hSub n.cast 4)))                   (instHDiv.hDiv (instHMul.hMul 9 (BalancedSliceKurtosis.invR A))                     (instHMul.hMul (instHSub.hSub n.cast 4) (instHSub.hSub n.cast 3))))                 (instHDiv.hDiv (instHMul.hMul 3 (instHPow.hPow (BalancedSliceKurtosis.invS A) 2))                   (instHMul.hMul (instHMul.hMul (instHSub.hSub n.cast 4) (instHSub.hSub n.cast 3))                     (instHSub.hSub n.cast 2))))",
+      "BalancedSliceKurtosis.errW_eq": "∀ {n : Nat},   instLENat.le 8 n →     ∀ {A : Fin n → Fin n → Real},       (∀ (i j : Fin n), Eq (A i j) (A j i)) →         (∀ (i : Fin n), Eq (A i i) 0) →           (∀ (i : Fin n), Eq (Finset.univ.sum fun j => A i j) 0) →             Eq (BalancedSliceKurtosis.errW A)               (instHSub.hSub                 (instHSub.hSub (instHSub.hSub (BalancedSliceKurtosis.invR A) (BalancedSliceKurtosis.invF A))                   (BalancedSliceKurtosis.invT A))                 (instHDiv.hDiv                   (instHAdd.hAdd                     (instHAdd.hAdd (instHSub.hSub (BalancedSliceKurtosis.invU A) (BalancedSliceKurtosis.invR A))                       (instHMul.hMul 2 (BalancedSliceKurtosis.invT A)))                     (BalancedSliceKurtosis.invF A))                   (instHSub.hSub n.cast 1)))",
+      "BalancedSliceKurtosis.extremalMatrix_symm": "∀ (m : Nat) (σ : Fin (instHMul.hMul 2 m) → Real) (i j : Fin (instHMul.hMul 2 m)),   Eq (BalancedSliceKurtosis.extremalMatrix m σ i j) (BalancedSliceKurtosis.extremalMatrix m σ j i)",
+      "BalancedSliceKurtosis.extremalMatrix_diag": "∀ {m : Nat},   instLENat.le 4 m →     ∀ {σ : Fin (instHMul.hMul 2 m) → Real},       SetLike.instMembership.mem (BalancedSliceKurtosis.balancedSlice m) σ →         ∀ (i : Fin (instHMul.hMul 2 m)), Eq (BalancedSliceKurtosis.extremalMatrix m σ i i) 0",
+      "BalancedSliceKurtosis.extremalMatrix_offDiag": "∀ {m : Nat},   instLENat.le 4 m →     ∀ (σ : Fin (instHMul.hMul 2 m) → Real) {i j : Fin (instHMul.hMul 2 m)},       Ne i j →         Eq (BalancedSliceKurtosis.extremalMatrix m σ i j)           (instHAdd.hAdd (instHMul.hMul (σ i) (σ j)) (instHDiv.hDiv 1 (instHSub.hSub (instHMul.hMul 2 m.cast) 1)))",
+      "BalancedSliceKurtosis.extremalMatrix_rowSum": "∀ {m : Nat},   instLENat.le 4 m →     ∀ {σ : Fin (instHMul.hMul 2 m) → Real},       SetLike.instMembership.mem (BalancedSliceKurtosis.balancedSlice m) σ →         ∀ (i : Fin (instHMul.hMul 2 m)), Eq (Finset.univ.sum fun j => BalancedSliceKurtosis.extremalMatrix m σ i j) 0",
+      "BalancedSliceKurtosis.eigenvalue_pair_residual": "∀ {N : Nat},   instLENat.le 7 N →     ∀ (lam : Fin N → Real),       Eq (Finset.univ.sum fun i => lam i) 0 →         have s := Finset.univ.sum fun i => instHPow.hPow (lam i) 2;         have U := Finset.univ.sum fun i => instHPow.hPow (lam i) 4;         have e := fun i =>           instHDiv.hDiv             (instHAdd.hAdd (Real.instNeg.neg (instHPow.hPow (lam i) 2))               (instHDiv.hDiv s (instHMul.hMul 2 (instHSub.hSub N.cast 1))))             (instHSub.hSub N.cast 2);         Eq           (instHMul.hMul (instHDiv.hDiv (instHSub.hSub N.cast 2) N.cast)             (Finset.univ.sum fun i =>               Finset.univ.sum fun j =>                 ite (Ne i j)                   (instHPow.hPow (instHSub.hSub (instHSub.hSub (instHMul.hMul (lam i) (lam j)) (e i)) (e j)) 2) 0))           (instHSub.hSub             (instHMul.hMul               (instHDiv.hDiv (instHAdd.hAdd (instHSub.hSub (instHPow.hPow N.cast 2) (instHMul.hMul 3 N.cast)) 3)                 (instHMul.hMul N.cast (instHSub.hSub N.cast 1)))               (instHPow.hPow s 2))             U)",
+      "BalancedSliceKurtosis.eigenvalue_single_exception_of_zero": "∀ {N : Nat},   instLENat.le 7 N →     ∀ (lam : Fin N → Real),       Eq (Finset.univ.sum fun i => lam i) 0 →         Real.instLT.lt 0 (Finset.univ.sum fun i => instHPow.hPow (lam i) 2) →           Eq               (Finset.univ.sum fun i =>                 Finset.univ.sum fun j =>                   ite (Ne i j)                     (instHPow.hPow                       (instHSub.hSub                         (instHSub.hSub (instHMul.hMul (lam i) (lam j))                           (instHDiv.hDiv                             (instHAdd.hAdd (Real.instNeg.neg (instHPow.hPow (lam i) 2))                               (instHDiv.hDiv (Finset.univ.sum fun k => instHPow.hPow (lam k) 2)                                 (instHMul.hMul 2 (instHSub.hSub N.cast 1))))                             (instHSub.hSub N.cast 2)))                         (instHDiv.hDiv                           (instHAdd.hAdd (Real.instNeg.neg (instHPow.hPow (lam j) 2))                             (instHDiv.hDiv (Finset.univ.sum fun k => instHPow.hPow (lam k) 2)                               (instHMul.hMul 2 (instHSub.hSub N.cast 1))))                           (instHSub.hSub N.cast 2)))                       2)                     0)               0 →             Exists fun i₀ =>               Exists fun a => Exists fun b => And (Ne a b) (And (Eq (lam i₀) a) (∀ (i : Fin N), Ne i i₀ → Eq (lam i) b))",
+      "BalancedSliceKurtosis.spectral_decomp_on_onesOrtho": "∀ {n : Nat},   instLENat.le 8 n →     ∀ {A : Fin n → Fin n → Real},       (∀ (i j : Fin n), Eq (A i j) (A j i)) →         (∀ (i : Fin n), Eq (A i i) 0) →           (∀ (i : Fin n), Eq (Finset.univ.sum fun j => A i j) 0) →             Exists fun lam =>               Exists fun v =>                 And (∀ (k : Fin (instHSub.hSub n 1)), Eq (Finset.univ.sum fun i => v k i) 0)                   (And                     (∀ (k l : Fin (instHSub.hSub n 1)),                       Eq (Finset.univ.sum fun i => instHMul.hMul (v k i) (v l i)) (ite (Eq k l) 1 0))                     (And                       (∀ (i j : Fin n),                         Eq (Finset.univ.sum fun k => instHMul.hMul (v k i) (v k j))                           (instHSub.hSub (ite (Eq i j) 1 0) (instHDiv.hDiv 1 n.cast)))                       (And                         (∀ (i j : Fin n),                           Eq (A i j) (Finset.univ.sum fun k => instHMul.hMul (instHMul.hMul (lam k) (v k i)) (v k j)))                         (And (Eq (Finset.univ.sum fun k => lam k) 0)                           (And (Eq (Finset.univ.sum fun k => instHPow.hPow (lam k) 2) (BalancedSliceKurtosis.invS A))                             (Eq (Finset.univ.sum fun k => instHPow.hPow (lam k) 4) (BalancedSliceKurtosis.invU A)))))))",
+      "BalancedSliceKurtosis.errZ_nonneg": "∀ {n : Nat},   instLENat.le 8 n →     ∀ {A : Fin n → Fin n → Real},       (∀ (i j : Fin n), Eq (A i j) (A j i)) →         (∀ (i : Fin n), Eq (A i i) 0) →           (∀ (i : Fin n), Eq (Finset.univ.sum fun j => A i j) 0) → Real.instLE.le 0 (BalancedSliceKurtosis.errZ A)",
+      "BalancedSliceKurtosis.rigidity_of_errZ_zero": "∀ {m : Nat},   instLENat.le 4 m →     ∀ {A : Fin (instHMul.hMul 2 m) → Fin (instHMul.hMul 2 m) → Real},       (∀ (i j : Fin (instHMul.hMul 2 m)), Eq (A i j) (A j i)) →         (∀ (i : Fin (instHMul.hMul 2 m)), Eq (A i i) 0) →           (∀ (i : Fin (instHMul.hMul 2 m)), Eq (Finset.univ.sum fun j => A i j) 0) →             Real.instLT.lt 0 (BalancedSliceKurtosis.invS A) →               Eq (BalancedSliceKurtosis.errZ A) 0 →                 Exists fun σ =>                   Exists fun c₀ =>                     And (SetLike.instMembership.mem (BalancedSliceKurtosis.balancedSlice m) σ)                       (And (Ne c₀ 0)                         (∀ (i j : Fin (instHMul.hMul 2 m)),                           Eq (A i j) (instHMul.hMul c₀ (BalancedSliceKurtosis.extremalMatrix m σ i j))))",
+      "BalancedSliceKurtosis.weightAlpha_pos": "∀ {n : Real}, Real.instLE.le 8 n → Real.instLT.lt 0 (BalancedSliceKurtosis.weightAlpha n)",
+      "BalancedSliceKurtosis.weightBeta_pos": "∀ {n : Real}, Real.instLE.le 8 n → Real.instLT.lt 0 (BalancedSliceKurtosis.weightBeta n)",
+      "BalancedSliceKurtosis.weightGamma_pos": "∀ {n : Real}, Real.instLE.le 8 n → Real.instLT.lt 0 (BalancedSliceKurtosis.weightGamma n)",
+      "BalancedSliceKurtosis.weightDelta_pos": "∀ {n : Real}, Real.instLE.le 8 n → Real.instLT.lt 0 (BalancedSliceKurtosis.weightDelta n)",
+      "BalancedSliceKurtosis.master_fourth_moment_identity": "∀ {m : Nat},   instLENat.le 4 m →     ∀ {A : Fin (instHMul.hMul 2 m) → Fin (instHMul.hMul 2 m) → Real},       (∀ (i j : Fin (instHMul.hMul 2 m)), Eq (A i j) (A j i)) →         (∀ (i : Fin (instHMul.hMul 2 m)), Eq (A i i) 0) →           (∀ (i : Fin (instHMul.hMul 2 m)), Eq (Finset.univ.sum fun j => A i j) 0) →             have n := instHMul.hMul 2 m.cast;             Eq               (instHAdd.hAdd                 (instHAdd.hAdd                   (instHAdd.hAdd                     (instHAdd.hAdd                       (instHDiv.hDiv                         (BalancedSliceKurtosis.sliceExpect m fun x =>                           instHPow.hPow                             (instHMul.hMul (1 / 2)                               (Finset.univ.sum fun i =>                                 Finset.univ.sum fun j => instHMul.hMul (instHMul.hMul (A i j) (x i)) (x j)))                             4)                         (BalancedSliceKurtosis.sliceV m 4))                       (instHMul.hMul (BalancedSliceKurtosis.weightAlpha n) (BalancedSliceKurtosis.errH A)))                     (instHMul.hMul (BalancedSliceKurtosis.weightBeta n) (BalancedSliceKurtosis.errW A)))                   (instHMul.hMul (BalancedSliceKurtosis.weightGamma n) (BalancedSliceKurtosis.errZ A)))                 (instHMul.hMul (BalancedSliceKurtosis.weightDelta n) (BalancedSliceKurtosis.errJ A)))               (instHMul.hMul (BalancedSliceKurtosis.constC n) (instHPow.hPow (BalancedSliceKurtosis.invS A) 2))",
+      "BalancedSliceKurtosis.extremalMatrix_quad_eq": "∀ {m : Nat},   instLENat.le 4 m →     ∀ {σ x : Fin (instHMul.hMul 2 m) → Real},       SetLike.instMembership.mem (BalancedSliceKurtosis.balancedSlice m) σ →         SetLike.instMembership.mem (BalancedSliceKurtosis.balancedSlice m) x →           Eq             (instHMul.hMul (1 / 2)               (Finset.univ.sum fun i =>                 Finset.univ.sum fun j =>                   instHMul.hMul (instHMul.hMul (BalancedSliceKurtosis.extremalMatrix m σ i j) (x i)) (x j)))             (instHMul.hMul 2 (BalancedSliceKurtosis.halfSliceQuad m (BalancedSliceKurtosis.posSetOfSign m σ) x))",
+      "BalancedSliceKurtosis.extremalMatrix_errors_zero": "∀ {m : Nat},   instLENat.le 4 m →     ∀ {σ : Fin (instHMul.hMul 2 m) → Real},       SetLike.instMembership.mem (BalancedSliceKurtosis.balancedSlice m) σ →         And (Eq (BalancedSliceKurtosis.errH (BalancedSliceKurtosis.extremalMatrix m σ)) 0)           (And (Eq (BalancedSliceKurtosis.errW (BalancedSliceKurtosis.extremalMatrix m σ)) 0)             (And (Eq (BalancedSliceKurtosis.errZ (BalancedSliceKurtosis.extremalMatrix m σ)) 0)               (Eq (BalancedSliceKurtosis.errJ (BalancedSliceKurtosis.extremalMatrix m σ)) 0)))",
+      "BalancedSliceKurtosis.bound_const_eq_extremal_kurtosis": "∀ {m : Nat},   instLENat.le 4 m →     Eq       (instHDiv.hDiv         (instHMul.hMul (instHMul.hMul 4 (BalancedSliceKurtosis.sliceV m 4))           (BalancedSliceKurtosis.constC (instHMul.hMul 2 m.cast)))         (instHPow.hPow (BalancedSliceKurtosis.sliceV m 2) 2))       (instHDiv.hDiv (BalancedSliceKurtosis.extremalMoment m 4)         (instHPow.hPow (BalancedSliceKurtosis.extremalMoment m 2) 2))"
+    },
+    "verify_axiom_queries_count": 55,
+    "trusted_definition_surface": [
+      "BalancedSliceKurtosis.arrD (BalancedSliceKurtosis.TripleErrors)",
+      "BalancedSliceKurtosis.arrD._proof_1 (BalancedSliceKurtosis.TripleErrors)",
+      "BalancedSliceKurtosis.arrG (BalancedSliceKurtosis.TripleErrors)",
+      "BalancedSliceKurtosis.arrH (BalancedSliceKurtosis.TripleErrors)",
+      "BalancedSliceKurtosis.arrW (BalancedSliceKurtosis.TripleErrors)",
+      "BalancedSliceKurtosis.arrh (BalancedSliceKurtosis.TripleErrors)",
+      "BalancedSliceKurtosis.arrh._proof_1 (BalancedSliceKurtosis.TripleErrors)",
+      "BalancedSliceKurtosis.arrh._proof_2 (BalancedSliceKurtosis.TripleErrors)",
+      "BalancedSliceKurtosis.arrw (BalancedSliceKurtosis.TripleErrors)",
+      "BalancedSliceKurtosis.balancedSlice (BalancedSliceKurtosis.Defs)",
+      "BalancedSliceKurtosis.centeredMatrix (BalancedSliceKurtosis.RowCentering)",
+      "BalancedSliceKurtosis.centeredQuadForm (BalancedSliceKurtosis.Defs)",
+      "BalancedSliceKurtosis.centeredQuadForm._proof_1 (BalancedSliceKurtosis.Defs)",
+      "BalancedSliceKurtosis.constC (BalancedSliceKurtosis.Main)",
+      "BalancedSliceKurtosis.errH (BalancedSliceKurtosis.TripleErrors)",
+      "BalancedSliceKurtosis.errJ (BalancedSliceKurtosis.TripleErrors)",
+      "BalancedSliceKurtosis.errW (BalancedSliceKurtosis.TripleErrors)",
+      "BalancedSliceKurtosis.errZ (BalancedSliceKurtosis.SpectralError)",
+      "BalancedSliceKurtosis.errZ._proof_1 (BalancedSliceKurtosis.SpectralError)",
+      "BalancedSliceKurtosis.extremalMatrix (BalancedSliceKurtosis.SpectralError)",
+      "BalancedSliceKurtosis.extremalMatrix._proof_1 (BalancedSliceKurtosis.SpectralError)",
+      "BalancedSliceKurtosis.extremalMoment (BalancedSliceKurtosis.Defs)",
+      "BalancedSliceKurtosis.halfSliceQuad (BalancedSliceKurtosis.Defs)",
+      "BalancedSliceKurtosis.invF (BalancedSliceKurtosis.RowCentering)",
+      "BalancedSliceKurtosis.invR (BalancedSliceKurtosis.RowCentering)",
+      "BalancedSliceKurtosis.invS (BalancedSliceKurtosis.RowCentering)",
+      "BalancedSliceKurtosis.invT (BalancedSliceKurtosis.RowCentering)",
+      "BalancedSliceKurtosis.invU (BalancedSliceKurtosis.RowCentering)",
+      "BalancedSliceKurtosis.matB (BalancedSliceKurtosis.RowCentering)",
+      "BalancedSliceKurtosis.origRowSum (BalancedSliceKurtosis.RowCentering)",
+      "BalancedSliceKurtosis.posSetOfSign (BalancedSliceKurtosis.Defs)",
+      "BalancedSliceKurtosis.rowSq (BalancedSliceKurtosis.RowCentering)",
+      "BalancedSliceKurtosis.shiftL (BalancedSliceKurtosis.RowCentering)",
+      "BalancedSliceKurtosis.shiftL._proof_1 (BalancedSliceKurtosis.RowCentering)",
+      "BalancedSliceKurtosis.shiftU (BalancedSliceKurtosis.RowCentering)",
+      "BalancedSliceKurtosis.signOfSubset (BalancedSliceKurtosis.Defs)",
+      "BalancedSliceKurtosis.sliceBlockVal (BalancedSliceKurtosis.Defs)",
+      "BalancedSliceKurtosis.sliceExpect (BalancedSliceKurtosis.Defs)",
+      "BalancedSliceKurtosis.sliceV (BalancedSliceKurtosis.SliceMoments)",
+      "BalancedSliceKurtosis.sliceV._proof_1 (BalancedSliceKurtosis.SliceMoments)",
+      "BalancedSliceKurtosis.sumDistinctTriples (BalancedSliceKurtosis.TripleErrors)",
+      "BalancedSliceKurtosis.symmOffDiag (BalancedSliceKurtosis.RowCentering)",
+      "BalancedSliceKurtosis.weightAlpha (BalancedSliceKurtosis.Main)",
+      "BalancedSliceKurtosis.weightAlpha._proof_1 (BalancedSliceKurtosis.Main)",
+      "BalancedSliceKurtosis.weightAlpha._proof_2 (BalancedSliceKurtosis.Main)",
+      "BalancedSliceKurtosis.weightAlpha._proof_3 (BalancedSliceKurtosis.Main)",
+      "BalancedSliceKurtosis.weightAlpha._proof_4 (BalancedSliceKurtosis.Main)",
+      "BalancedSliceKurtosis.weightAlpha._proof_5 (BalancedSliceKurtosis.Main)",
+      "BalancedSliceKurtosis.weightAlpha._proof_6 (BalancedSliceKurtosis.Main)",
+      "BalancedSliceKurtosis.weightAlpha._proof_7 (BalancedSliceKurtosis.Main)",
+      "BalancedSliceKurtosis.weightBeta (BalancedSliceKurtosis.Main)",
+      "BalancedSliceKurtosis.weightBeta._proof_1 (BalancedSliceKurtosis.Main)",
+      "BalancedSliceKurtosis.weightBeta._proof_2 (BalancedSliceKurtosis.Main)",
+      "BalancedSliceKurtosis.weightBeta._proof_3 (BalancedSliceKurtosis.Main)",
+      "BalancedSliceKurtosis.weightDelta (BalancedSliceKurtosis.Main)",
+      "BalancedSliceKurtosis.weightDelta._proof_1 (BalancedSliceKurtosis.Main)",
+      "BalancedSliceKurtosis.weightDelta._proof_2 (BalancedSliceKurtosis.Main)",
+      "BalancedSliceKurtosis.weightDelta._proof_3 (BalancedSliceKurtosis.Main)",
+      "BalancedSliceKurtosis.weightDelta._proof_4 (BalancedSliceKurtosis.Main)",
+      "BalancedSliceKurtosis.weightDelta._proof_5 (BalancedSliceKurtosis.Main)",
+      "BalancedSliceKurtosis.weightGamma (BalancedSliceKurtosis.Main)",
+      "BalancedSliceKurtosis.weightGamma._proof_1 (BalancedSliceKurtosis.Main)",
+      "BalancedSliceKurtosis.weightGamma._proof_2 (BalancedSliceKurtosis.Main)",
+      "BalancedSliceKurtosis.weightGamma._proof_3 (BalancedSliceKurtosis.Main)"
+    ],
+    "custom_definition_count": 64,
+    "spec_comparator_checked": 9,
+    "spec_comparator_theorems_checked": 3,
+    "spec_comparator_definitions_checked": 6,
+    "spec_mismatches": []
+  },
+  "kernel_fidelity": {
+    "ok": true,
+    "errors": [],
+    "spec_module": "Challenge",
+    "statements": {
+      "BalancedSliceKurtosis.extremalMoment_two_pos": "∀ {m : ℕ}, 4 ≤ m → 0 < BalancedSliceKurtosis.extremalMoment m 2",
+      "BalancedSliceKurtosis.balanced_slice_quadratic_kurtosis_le": "∀ {m : ℕ}, 4 ≤ m → ∀ (a : Fin (2 * m) → Fin (2 * m) → ℝ), (0 < BalancedSliceKurtosis.sliceExpect m fun (x : Fin (2 * m) → ℝ) => BalancedSliceKurtosis.centeredQuadForm m a x ^ 2) → (BalancedSliceKurtosis.sliceExpect m fun (x : Fin (2 * m) → ℝ) => BalancedSliceKurtosis.centeredQuadForm m a x ^ 4) / (BalancedSliceKurtosis.sliceExpect m fun (x : Fin (2 * m) → ℝ) => BalancedSliceKurtosis.centeredQuadForm m a x ^ 2) ^ 2 ≤ BalancedSliceKurtosis.extremalMoment m 4 / BalancedSliceKurtosis.extremalMoment m 2 ^ 2",
+      "BalancedSliceKurtosis.balanced_slice_quadratic_kurtosis_eq_iff": "∀ {m : ℕ}, 4 ≤ m → ∀ (a : Fin (2 * m) → Fin (2 * m) → ℝ), (0 < BalancedSliceKurtosis.sliceExpect m fun (x : Fin (2 * m) → ℝ) => BalancedSliceKurtosis.centeredQuadForm m a x ^ 2) → ((BalancedSliceKurtosis.sliceExpect m fun (x : Fin (2 * m) → ℝ) => BalancedSliceKurtosis.centeredQuadForm m a x ^ 4) / (BalancedSliceKurtosis.sliceExpect m fun (x : Fin (2 * m) → ℝ) => BalancedSliceKurtosis.centeredQuadForm m a x ^ 2) ^ 2 = BalancedSliceKurtosis.extremalMoment m 4 / BalancedSliceKurtosis.extremalMoment m 2 ^ 2 ↔ ∃ (S : Finset (Fin (2 * m))) (c : ℝ), S.card = m ∧ c ≠ 0 ∧ ∀ x ∈ BalancedSliceKurtosis.balancedSlice m, BalancedSliceKurtosis.centeredQuadForm m a x = c * BalancedSliceKurtosis.halfSliceQuad m S x)"
+    },
+    "statement_sha256": {
+      "BalancedSliceKurtosis.extremalMoment_two_pos": "69987b58520cb82251789549b9b980cc42e14198f9c3b0cbd2abc172447c4807",
+      "BalancedSliceKurtosis.balanced_slice_quadratic_kurtosis_le": "f8fe059b0ba14ddff148115c503345a2064b788c0a230f18337b076f99919f5b",
+      "BalancedSliceKurtosis.balanced_slice_quadratic_kurtosis_eq_iff": "b5332b3797d1d196f97373df5b727b91d5920b5b2cd6391623991074245725b0"
+    },
+    "binders": {
+      "BalancedSliceKurtosis.extremalMoment_two_pos": 2,
+      "BalancedSliceKurtosis.balanced_slice_quadratic_kurtosis_le": 4,
+      "BalancedSliceKurtosis.balanced_slice_quadratic_kurtosis_eq_iff": 4
+    },
+    "witness_coverage": {
+      "BalancedSliceKurtosis.extremalMoment_two_pos": "required",
+      "BalancedSliceKurtosis.balanced_slice_quadratic_kurtosis_le": "required",
+      "BalancedSliceKurtosis.balanced_slice_quadratic_kurtosis_eq_iff": "required"
+    },
+    "nonvacuity": {
+      "BalancedSliceKurtosis.extremalMoment_two_pos": "∃ (m : ℕ) (_ : 4 ≤ m), True",
+      "BalancedSliceKurtosis.balanced_slice_quadratic_kurtosis_le": "∃ (m : ℕ) (_ : 4 ≤ m) (a : Fin (2 * m) → Fin (2 * m) → ℝ) (_ : 0 < BalancedSliceKurtosis.sliceExpect m fun (x : Fin (2 * m) → ℝ) => BalancedSliceKurtosis.centeredQuadForm m a x ^ 2), True",
+      "BalancedSliceKurtosis.balanced_slice_quadratic_kurtosis_eq_iff": "∃ (m : ℕ) (_ : 4 ≤ m) (a : Fin (2 * m) → Fin (2 * m) → ℝ) (_ : 0 < BalancedSliceKurtosis.sliceExpect m fun (x : Fin (2 * m) → ℝ) => BalancedSliceKurtosis.centeredQuadForm m a x ^ 2), True"
+    },
+    "witnesses": {
+      "BalancedSliceKurtosis.balanced_slice_quadratic_kurtosis_eq_iff": [
+        "BalancedSliceKurtosis.balanced_slice_quadratic_kurtosis_eq_iff_nonvacuous",
+        "BalancedSliceKurtosis.balanced_slice_quadratic_kurtosis_le_nonvacuous"
+      ],
+      "BalancedSliceKurtosis.balanced_slice_quadratic_kurtosis_le": [
+        "BalancedSliceKurtosis.balanced_slice_quadratic_kurtosis_eq_iff_nonvacuous",
+        "BalancedSliceKurtosis.balanced_slice_quadratic_kurtosis_le_nonvacuous"
+      ],
+      "BalancedSliceKurtosis.extremalMoment_two_pos": [
+        "BalancedSliceKurtosis.extremalMoment_two_pos_nonvacuous"
+      ]
+    },
+    "surface": [
+      "BalancedSliceKurtosis.extremalMoment",
+      "BalancedSliceKurtosis.sliceBlockVal",
+      "BalancedSliceKurtosis.centeredQuadForm",
+      "BalancedSliceKurtosis.sliceExpect",
+      "BalancedSliceKurtosis.balancedSlice",
+      "BalancedSliceKurtosis.halfSliceQuad"
+    ],
+    "domain_model_surface": [
+      "BalancedSliceKurtosis.extremalMoment",
+      "BalancedSliceKurtosis.sliceBlockVal",
+      "BalancedSliceKurtosis.centeredQuadForm",
+      "BalancedSliceKurtosis.sliceExpect",
+      "BalancedSliceKurtosis.balancedSlice",
+      "BalancedSliceKurtosis.halfSliceQuad"
+    ],
+    "footguns": [
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "division_operator",
+        "declaration": "BalancedSliceKurtosis.balanced_slice_quadratic_kurtosis_eq_iff",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Real"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "division_operator",
+        "declaration": "BalancedSliceKurtosis.balanced_slice_quadratic_kurtosis_le",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Real"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "division_operator",
+        "declaration": "BalancedSliceKurtosis.centeredQuadForm",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Real"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "division_operator",
+        "declaration": "BalancedSliceKurtosis.extremalMoment",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Real"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "division_operator",
+        "declaration": "BalancedSliceKurtosis.halfSliceQuad",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Real"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "division_operator",
+        "declaration": "BalancedSliceKurtosis.sliceBlockVal",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Real"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "division_operator",
+        "declaration": "BalancedSliceKurtosis.sliceExpect",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Real"
+        ],
+        "source": "kernel"
+      }
+    ],
+    "orphan_instances": [],
+    "sanity_theorems": [
+      {
+        "axioms": [],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [],
+        "name": "BalancedSliceKurtosis.extremalMoment_two_pos_nonvacuous",
+        "statement": "∃ (m : ℕ) (_ : 4 ≤ m), True"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "BalancedSliceKurtosis.sliceExpect",
+          "BalancedSliceKurtosis.centeredQuadForm"
+        ],
+        "name": "BalancedSliceKurtosis.balanced_slice_quadratic_kurtosis_le_nonvacuous",
+        "statement": "∃ (m : ℕ) (_ : 4 ≤ m) (a : Fin (2 * m) → Fin (2 * m) → ℝ) (_ : 0 < BalancedSliceKurtosis.sliceExpect m fun (x : Fin (2 * m) → ℝ) => BalancedSliceKurtosis.centeredQuadForm m a x ^ 2), True"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "BalancedSliceKurtosis.centeredQuadForm",
+          "BalancedSliceKurtosis.witnessA4",
+          "BalancedSliceKurtosis.signOfSubset",
+          "BalancedSliceKurtosis.witnessS4"
+        ],
+        "name": "BalancedSliceKurtosis.sanity_centeredQuadForm_neg",
+        "statement": "BalancedSliceKurtosis.centeredQuadForm 4 BalancedSliceKurtosis.witnessA4 (BalancedSliceKurtosis.signOfSubset 4 BalancedSliceKurtosis.witnessS4) ≠ 0"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "BalancedSliceKurtosis.sliceExpect",
+          "BalancedSliceKurtosis.centeredQuadForm"
+        ],
+        "name": "BalancedSliceKurtosis.balanced_slice_quadratic_kurtosis_eq_iff_nonvacuous",
+        "statement": "∃ (m : ℕ) (_ : 4 ≤ m) (a : Fin (2 * m) → Fin (2 * m) → ℝ) (_ : 0 < BalancedSliceKurtosis.sliceExpect m fun (x : Fin (2 * m) → ℝ) => BalancedSliceKurtosis.centeredQuadForm m a x ^ 2), True"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "BalancedSliceKurtosis.extremalMoment"
+        ],
+        "name": "BalancedSliceKurtosis.sanity_extremalMoment_neg",
+        "statement": "BalancedSliceKurtosis.extremalMoment 4 2 ≠ 0"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "BalancedSliceKurtosis.sliceBlockVal"
+        ],
+        "name": "BalancedSliceKurtosis.sanity_sliceBlockVal_pos",
+        "statement": "BalancedSliceKurtosis.sliceBlockVal 4 4 = 96 / 7"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "BalancedSliceKurtosis.balancedSlice",
+          "BalancedSliceKurtosis.signOfSubset"
+        ],
+        "name": "BalancedSliceKurtosis.sanity_balancedSlice_pos",
+        "statement": "BalancedSliceKurtosis.signOfSubset 1 {0} ∈ BalancedSliceKurtosis.balancedSlice 1"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "BalancedSliceKurtosis.sliceExpect"
+        ],
+        "name": "BalancedSliceKurtosis.sanity_sliceExpect_pos",
+        "statement": "(BalancedSliceKurtosis.sliceExpect 1 fun (x : Fin (2 * 1) → ℝ) => 1) = 1"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "BalancedSliceKurtosis.halfSliceQuad",
+          "BalancedSliceKurtosis.witnessS4",
+          "BalancedSliceKurtosis.signOfSubset"
+        ],
+        "name": "BalancedSliceKurtosis.sanity_halfSliceQuad_neg",
+        "statement": "BalancedSliceKurtosis.halfSliceQuad 4 BalancedSliceKurtosis.witnessS4 (BalancedSliceKurtosis.signOfSubset 4 BalancedSliceKurtosis.witnessS4) ≠ 0"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "BalancedSliceKurtosis.centeredQuadForm",
+          "BalancedSliceKurtosis.signOfSubset",
+          "BalancedSliceKurtosis.witnessS4"
+        ],
+        "name": "BalancedSliceKurtosis.sanity_centeredQuadForm_pos",
+        "statement": "BalancedSliceKurtosis.centeredQuadForm 4 (fun (x x_1 : Fin (2 * 4)) => 0) (BalancedSliceKurtosis.signOfSubset 4 BalancedSliceKurtosis.witnessS4) = 0"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "BalancedSliceKurtosis.extremalMoment"
+        ],
+        "name": "BalancedSliceKurtosis.sanity_extremalMoment_pos",
+        "statement": "0 < BalancedSliceKurtosis.extremalMoment 4 2"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "BalancedSliceKurtosis.sliceExpect"
+        ],
+        "name": "BalancedSliceKurtosis.sanity_sliceExpect_neg",
+        "statement": "(BalancedSliceKurtosis.sliceExpect 1 fun (x : Fin (2 * 1) → ℝ) => 1) ≠ 0"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "BalancedSliceKurtosis.halfSliceQuad",
+          "BalancedSliceKurtosis.witnessS4",
+          "BalancedSliceKurtosis.signOfSubset"
+        ],
+        "name": "BalancedSliceKurtosis.sanity_halfSliceQuad_pos",
+        "statement": "BalancedSliceKurtosis.halfSliceQuad 4 BalancedSliceKurtosis.witnessS4 (BalancedSliceKurtosis.signOfSubset 4 BalancedSliceKurtosis.witnessS4) = 96 / 7"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "BalancedSliceKurtosis.sliceBlockVal"
+        ],
+        "name": "BalancedSliceKurtosis.sanity_sliceBlockVal_neg",
+        "statement": "BalancedSliceKurtosis.sliceBlockVal 4 4 ≠ 0"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "BalancedSliceKurtosis.balancedSlice"
+        ],
+        "name": "BalancedSliceKurtosis.sanity_balancedSlice_neg",
+        "statement": "(fun (x : Fin (2 * 1)) => 1) ∉ BalancedSliceKurtosis.balancedSlice 1"
+      }
+    ],
+    "definition_tests": {
+      "affirmative": [
+        "BalancedSliceKurtosis.sanity_balancedSlice_pos",
+        "BalancedSliceKurtosis.sanity_centeredQuadForm_pos",
+        "BalancedSliceKurtosis.sanity_extremalMoment_pos",
+        "BalancedSliceKurtosis.sanity_halfSliceQuad_pos",
+        "BalancedSliceKurtosis.sanity_sliceBlockVal_pos",
+        "BalancedSliceKurtosis.sanity_sliceExpect_pos"
+      ],
+      "negative": [
+        "BalancedSliceKurtosis.sanity_balancedSlice_neg",
+        "BalancedSliceKurtosis.sanity_centeredQuadForm_neg",
+        "BalancedSliceKurtosis.sanity_extremalMoment_neg",
+        "BalancedSliceKurtosis.sanity_halfSliceQuad_neg",
+        "BalancedSliceKurtosis.sanity_sliceBlockVal_neg",
+        "BalancedSliceKurtosis.sanity_sliceExpect_neg"
+      ]
+    }
+  },
+  "target": "BalancedSliceKurtosis",
+  "spec_file": "Challenge.lean",
+  "sanity_file": "BalancedSliceKurtosis/Sanity.lean",
+  "source_files": 9,
+  "sources_sha256": "edc84ec90e58fe3fea5f030d4ab3f1e9cc185f468957d2c42b26defed230404b",
+  "per_file_sha256": {
+    "BalancedSliceKurtosis.lean": "58a39f459f078e437bb7bc343002a6e5a58ce0cc2ba964ca4cac473c2948df1a",
+    "BalancedSliceKurtosis/Defs.lean": "a04b7d15248e251bdbd86318d98f9d05ddf7a71c7a5ba8bd6de37e87d547e76c",
+    "BalancedSliceKurtosis/Main.lean": "49106b2d65616a92b2732fdf286a95c02c9fdfa80a5335f8224c5b07b73340d0",
+    "BalancedSliceKurtosis/RowCentering.lean": "d919ddfa3c1de3639662eed62d057f02c8bf72a1da808309fb75997290e5977d",
+    "BalancedSliceKurtosis/Sanity.lean": "38a8697250a546ab9dad308668768487355e2b971d31153ff9a05786923d36b2",
+    "BalancedSliceKurtosis/SliceMoments.lean": "8e167a5eb0fcc03e4f94b39028c2c75c1ca43bd149698406c02463549f92aaa1",
+    "BalancedSliceKurtosis/SpectralError.lean": "5b668e439c8f1b2301011c3f986ad58e8fa76d5e0abd470caff8b9f5b9c8c0b1",
+    "BalancedSliceKurtosis/TripleErrors.lean": "188e9a938df2b310c5f21926ddfe44d553dc6d8329afbe19328b1402f70dad69",
+    "BalancedSliceKurtosis/Verify.lean": "9fd94ddccfeda03dd9b1d68417b2cbeda67bc04e236d8a64499e114610169de9"
+  },
+  "inputs_sha256": {
+    "BalancedSliceKurtosis/Verify.lean": "9fd94ddccfeda03dd9b1d68417b2cbeda67bc04e236d8a64499e114610169de9",
+    "BalancedSliceKurtosis.lean": "58a39f459f078e437bb7bc343002a6e5a58ce0cc2ba964ca4cac473c2948df1a",
+    "BalancedSliceKurtosis/Defs.lean": "a04b7d15248e251bdbd86318d98f9d05ddf7a71c7a5ba8bd6de37e87d547e76c",
+    "BalancedSliceKurtosis/Main.lean": "49106b2d65616a92b2732fdf286a95c02c9fdfa80a5335f8224c5b07b73340d0",
+    "BalancedSliceKurtosis/RowCentering.lean": "d919ddfa3c1de3639662eed62d057f02c8bf72a1da808309fb75997290e5977d",
+    "BalancedSliceKurtosis/SliceMoments.lean": "8e167a5eb0fcc03e4f94b39028c2c75c1ca43bd149698406c02463549f92aaa1",
+    "BalancedSliceKurtosis/SpectralError.lean": "5b668e439c8f1b2301011c3f986ad58e8fa76d5e0abd470caff8b9f5b9c8c0b1",
+    "BalancedSliceKurtosis/TripleErrors.lean": "188e9a938df2b310c5f21926ddfe44d553dc6d8329afbe19328b1402f70dad69",
+    "lean-toolchain": "ca5f1f601d34c49079e38d7e7041eb0f2a9c227fbc1df0f404820069a052330c",
+    "lake-manifest.json": "3f697bb741a8e92b7267f350f6328802d5c64cd9e9037d0cad391fcb46f52f33"
+  },
+  "per_file_code_signatures": {
+    "BalancedSliceKurtosis.lean": {
+      "code_sha256": "a1c4f39a4af88f64fb377c97d8fcc417e724224c5397803188cf2404e98b2c52",
+      "code_lines": 7,
+      "doc_slots": [],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "BalancedSliceKurtosis/Defs.lean": {
+      "code_sha256": "af06359f2dcb648a8f066d401d17969a9c6dfde6a88f331a1c4bf9ba7463ca67",
+      "code_lines": 243,
+      "doc_slots": [
+        [
+          18,
+          false,
+          "decl_doc"
+        ],
+        [
+          21,
+          false,
+          "decl_doc"
+        ],
+        [
+          23,
+          false,
+          "decl_doc"
+        ],
+        [
+          27,
+          false,
+          "decl_doc"
+        ],
+        [
+          29,
+          false,
+          "decl_doc"
+        ],
+        [
+          33,
+          false,
+          "decl_doc"
+        ],
+        [
+          36,
+          false,
+          "mod_doc"
+        ],
+        [
+          43,
+          false,
+          "decl_doc"
+        ],
+        [
+          45,
+          false,
+          "decl_doc"
+        ],
+        [
+          213,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "BalancedSliceKurtosis/Main.lean": {
+      "code_sha256": "5a3a9fe4f6cb75132f9ba425636b692dd2e956bd4aceed208f8809cc1567e581",
+      "code_lines": 554,
+      "doc_slots": [
+        [
+          17,
+          false,
+          "mod_doc"
+        ],
+        [
+          17,
+          false,
+          "decl_doc"
+        ],
+        [
+          20,
+          false,
+          "decl_doc"
+        ],
+        [
+          23,
+          false,
+          "decl_doc"
+        ],
+        [
+          26,
+          false,
+          "decl_doc"
+        ],
+        [
+          30,
+          false,
+          "decl_doc"
+        ],
+        [
+          66,
+          false,
+          "decl_doc"
+        ],
+        [
+          99,
+          false,
+          "mod_doc"
+        ],
+        [
+          99,
+          false,
+          "decl_doc"
+        ],
+        [
+          158,
+          false,
+          "decl_doc"
+        ],
+        [
+          346,
+          false,
+          "decl_doc"
+        ],
+        [
+          414,
+          false,
+          "mod_doc"
+        ],
+        [
+          414,
+          false,
+          "decl_doc"
+        ],
+        [
+          467,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "BalancedSliceKurtosis/RowCentering.lean": {
+      "code_sha256": "8e181c0ae203b777ab46aa516bbc0c2211d84fa76a6cc254960fbbe3321ccb73",
+      "code_lines": 272,
+      "doc_slots": [
+        [
+          12,
+          false,
+          "mod_doc"
+        ],
+        [
+          12,
+          false,
+          "decl_doc"
+        ],
+        [
+          14,
+          false,
+          "decl_doc"
+        ],
+        [
+          16,
+          false,
+          "decl_doc"
+        ],
+        [
+          18,
+          false,
+          "decl_doc"
+        ],
+        [
+          20,
+          false,
+          "decl_doc"
+        ],
+        [
+          90,
+          false,
+          "decl_doc"
+        ],
+        [
+          133,
+          false,
+          "decl_doc"
+        ],
+        [
+          235,
+          false,
+          "mod_doc"
+        ],
+        [
+          235,
+          false,
+          "decl_doc"
+        ],
+        [
+          237,
+          false,
+          "decl_doc"
+        ],
+        [
+          239,
+          false,
+          "decl_doc"
+        ],
+        [
+          241,
+          false,
+          "decl_doc"
+        ],
+        [
+          243,
+          false,
+          "decl_doc"
+        ],
+        [
+          245,
+          false,
+          "decl_doc"
+        ],
+        [
+          247,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "BalancedSliceKurtosis/Sanity.lean": {
+      "code_sha256": "43aa09f24284732db5f56ba5f560ac81bf3d0e9e5326adfb64856a25d9e79ae8",
+      "code_lines": 180,
+      "doc_slots": [
+        [
+          7,
+          false,
+          "mod_doc"
+        ],
+        [
+          9,
+          false,
+          "mod_doc"
+        ],
+        [
+          120,
+          false,
+          "mod_doc"
+        ],
+        [
+          131,
+          false,
+          "mod_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "BalancedSliceKurtosis/SliceMoments.lean": {
+      "code_sha256": "ded9b9206acdd77ab956963be6f1e95e89137aa433029da0dec33a95c7bc937b",
+      "code_lines": 2871,
+      "doc_slots": [
+        [
+          20,
+          false,
+          "mod_doc"
+        ],
+        [
+          20,
+          false,
+          "decl_doc"
+        ],
+        [
+          107,
+          false,
+          "mod_doc"
+        ],
+        [
+          107,
+          false,
+          "decl_doc"
+        ],
+        [
+          135,
+          false,
+          "decl_doc"
+        ],
+        [
+          141,
+          false,
+          "decl_doc"
+        ],
+        [
+          157,
+          false,
+          "decl_doc"
+        ],
+        [
+          203,
+          false,
+          "decl_doc"
+        ],
+        [
+          232,
+          false,
+          "mod_doc"
+        ],
+        [
+          232,
+          false,
+          "decl_doc"
+        ],
+        [
+          336,
+          false,
+          "decl_doc"
+        ],
+        [
+          473,
+          false,
+          "mod_doc"
+        ],
+        [
+          473,
+          false,
+          "decl_doc"
+        ],
+        [
+          497,
+          false,
+          "decl_doc"
+        ],
+        [
+          756,
+          false,
+          "mod_doc"
+        ],
+        [
+          773,
+          false,
+          "decl_doc"
+        ],
+        [
+          911,
+          false,
+          "decl_doc"
+        ],
+        [
+          1217,
+          false,
+          "decl_doc"
+        ],
+        [
+          1692,
+          false,
+          "decl_doc"
+        ],
+        [
+          1984,
+          false,
+          "decl_doc"
+        ],
+        [
+          2424,
+          false,
+          "decl_doc"
+        ],
+        [
+          2522,
+          false,
+          "mod_doc"
+        ],
+        [
+          2522,
+          false,
+          "decl_doc"
+        ],
+        [
+          2673,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "BalancedSliceKurtosis/SpectralError.lean": {
+      "code_sha256": "a4755ea0f8ee007d2db2d083883f39003079f11afcb59546ac7cc097874f0f3f",
+      "code_lines": 651,
+      "doc_slots": [
+        [
+          18,
+          false,
+          "mod_doc"
+        ],
+        [
+          18,
+          false,
+          "decl_doc"
+        ],
+        [
+          21,
+          false,
+          "decl_doc"
+        ],
+        [
+          64,
+          false,
+          "mod_doc"
+        ],
+        [
+          64,
+          false,
+          "decl_doc"
+        ],
+        [
+          173,
+          false,
+          "decl_doc"
+        ],
+        [
+          258,
+          false,
+          "mod_doc"
+        ],
+        [
+          258,
+          false,
+          "decl_doc"
+        ],
+        [
+          260,
+          false,
+          "decl_doc"
+        ],
+        [
+          300,
+          false,
+          "decl_doc"
+        ],
+        [
+          503,
+          false,
+          "decl_doc"
+        ],
+        [
+          533,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "BalancedSliceKurtosis/TripleErrors.lean": {
+      "code_sha256": "1f4d4bd7cf0146694750f849b1b396d5819e2f3468eacca3cc923cd014fd7b72",
+      "code_lines": 836,
+      "doc_slots": [
+        [
+          12,
+          false,
+          "mod_doc"
+        ],
+        [
+          12,
+          false,
+          "decl_doc"
+        ],
+        [
+          28,
+          false,
+          "decl_doc"
+        ],
+        [
+          30,
+          false,
+          "decl_doc"
+        ],
+        [
+          32,
+          false,
+          "decl_doc"
+        ],
+        [
+          34,
+          false,
+          "decl_doc"
+        ],
+        [
+          38,
+          false,
+          "decl_doc"
+        ],
+        [
+          40,
+          false,
+          "decl_doc"
+        ],
+        [
+          42,
+          false,
+          "decl_doc"
+        ],
+        [
+          45,
+          false,
+          "decl_doc"
+        ],
+        [
+          47,
+          false,
+          "decl_doc"
+        ],
+        [
+          63,
+          false,
+          "mod_doc"
+        ],
+        [
+          104,
+          false,
+          "decl_doc"
+        ],
+        [
+          130,
+          false,
+          "decl_doc"
+        ],
+        [
+          144,
+          false,
+          "decl_doc"
+        ],
+        [
+          211,
+          false,
+          "decl_doc"
+        ],
+        [
+          572,
+          false,
+          "decl_doc"
+        ],
+        [
+          594,
+          false,
+          "decl_doc"
+        ],
+        [
+          625,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "BalancedSliceKurtosis/Verify.lean": {
+      "code_sha256": "c01f2bfa0656b1db7d4ea43f666b1fcaaf4c779bc4f326fc7fff90fddca8ccf6",
+      "code_lines": 57,
+      "doc_slots": [
+        [
+          2,
+          false,
+          "mod_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    }
+  },
+  "config_sha256": {
+    "lean-toolchain": "ca5f1f601d34c49079e38d7e7041eb0f2a9c227fbc1df0f404820069a052330c",
+    "lake-manifest.json": "3f697bb741a8e92b7267f350f6328802d5c64cd9e9037d0cad391fcb46f52f33",
+    "lakefile.toml": "ce8ba36775492d5aecb5ee5b5885339967680ac99453edb2a2f358ac5a23e3ec"
+  },
+  "allow_native_decide": false,
+  "audit": {
+    "ok": true
+  },
+  "sanity": {
+    "ok": true,
+    "file": "Sanity.lean",
+    "spec_file": "Challenge.lean",
+    "theorems": [
+      "BalancedSliceKurtosis.extremalMoment_two_pos_nonvacuous",
+      "BalancedSliceKurtosis.balanced_slice_quadratic_kurtosis_le_nonvacuous",
+      "BalancedSliceKurtosis.sanity_centeredQuadForm_neg",
+      "BalancedSliceKurtosis.balanced_slice_quadratic_kurtosis_eq_iff_nonvacuous",
+      "BalancedSliceKurtosis.sanity_extremalMoment_neg",
+      "BalancedSliceKurtosis.sanity_sliceBlockVal_pos",
+      "BalancedSliceKurtosis.sanity_balancedSlice_pos",
+      "BalancedSliceKurtosis.sanity_sliceExpect_pos",
+      "BalancedSliceKurtosis.sanity_halfSliceQuad_neg",
+      "BalancedSliceKurtosis.sanity_centeredQuadForm_pos",
+      "BalancedSliceKurtosis.sanity_extremalMoment_pos",
+      "BalancedSliceKurtosis.sanity_sliceExpect_neg",
+      "BalancedSliceKurtosis.sanity_halfSliceQuad_pos",
+      "BalancedSliceKurtosis.sanity_sliceBlockVal_neg",
+      "BalancedSliceKurtosis.sanity_balancedSlice_neg"
+    ],
+    "nonvacuous_witnesses": 3,
+    "positive_tests": 6,
+    "negative_tests": 6,
+    "errors": []
+  }
+}

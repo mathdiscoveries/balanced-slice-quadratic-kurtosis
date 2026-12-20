@@ -1,0 +1,15 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Solution",
+  "theorem_names": [
+    "BalancedSliceKurtosis.extremalMoment_two_pos",
+    "BalancedSliceKurtosis.balanced_slice_quadratic_kurtosis_le",
+    "BalancedSliceKurtosis.balanced_slice_quadratic_kurtosis_eq_iff"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "enable_nanoda": false
+}

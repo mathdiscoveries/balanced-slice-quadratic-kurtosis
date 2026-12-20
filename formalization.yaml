@@ -1,0 +1,149 @@
+# yaml-language-server: $schema=https://raw.githubusercontent.com/mathlib-initiative/formalization.yaml/main/schema/formalization.schema.json
+version: "v0.4"
+
+project:
+  name: "Sharp Kurtosis of Quadratic Forms on the Balanced Sign Slice"
+  description: "For every integer m >= 4, let X be uniform on balanced sign vectors of length 2m with coordinate sum zero, and let Q(x) = sum_{i < j} a_{ij} (x_i x_j + 1/(2m - 1)) be a real centered quadratic form with E[Q(X)^2] > 0. This standalone pure-kernel Lean 4 package proves the sharp kurtosis upper bound E[Q(X)^4] / E[Q(X)^2]^2 <= M_4 / M_2^2, where M_r = binom(2m, m)^{-1} sum_{k=0}^m binom(m, k)^2 ((2k - m)^2 - m^2/(2m - 1))^r, together with positivity M_2 > 0 and full equality classification: equality holds if and only if Q equals a nonzero scalar multiple of ((sum_{i in S} x_i)^2 - m^2/(2m - 1)) on the slice for some m-element subset S. The proof combines row-sum centering, exact polynomial moment extraction, four nonnegative row-norm, triple, and spectral error terms, and spectral rigidity. Standard axioms only, zero sorry in proofs, zero native_decide. Generated and checked by AI systems. No human mathematician has yet refereed the proof. https://mathdiscoveries.org/results/balanced-slice-quadratic-kurtosis"
+  authors:
+    - "Tyler B. Hughes"
+  license: "Apache-2.0"
+  responsible_maintainers:
+    - "Tyler B. Hughes"
+
+classification:
+  arxiv: ["math.PR", "math.CO"]
+  msc2020: ["60E15", "05D05", "15A18"]
+
+sources:
+  - title: "Sharp kurtosis of quadratic forms on the balanced sign slice"
+    authors:
+      - "Tyler B. Hughes"
+    id: "https://mathdiscoveries.org/results/balanced-slice-quadratic-kurtosis"
+    type: paper
+    location: "https://mathdiscoveries.org/results/balanced-slice-quadratic-kurtosis"
+    relationship: formalizes
+    author_endorsement: participated
+    note: "Standalone formalization archive proving the sharp kurtosis inequality and equality classification for m >= 4 (3 compared declarations). Generated and checked by AI systems. No human mathematician has yet refereed the proof."
+  - title: "Orthogonal basis for functions over a slice of the Boolean hypercube"
+    authors:
+      - "Yuval Filmus"
+    id: "https://doi.org/10.37236/4567"
+    type: paper
+    location: "https://doi.org/10.37236/4567"
+    relationship: background
+    author_endorsement: n/a
+    note: "Electron. J. Combin. 23(1) (2016), P1.23; background on harmonic analysis over the Boolean slice."
+  - title: "Harmonicity and invariance on slices of the Boolean cube"
+    authors:
+      - "Yuval Filmus"
+      - "Elchanan Mossel"
+    id: "https://arxiv.org/abs/1507.02713"
+    type: paper
+    location: "https://arxiv.org/abs/1507.02713"
+    relationship: background
+    author_endorsement: n/a
+    note: "Background on invariance principles on slices of the Boolean cube."
+  - title: "Log-Sobolev inequality for the multislice, with applications"
+    authors:
+      - "Yuval Filmus"
+      - "Ryan O'Donnell"
+      - "Xinyu Wu"
+    id: "https://doi.org/10.1214/22-EJP749"
+    type: paper
+    location: "https://doi.org/10.1214/22-EJP749"
+    relationship: background
+    author_endorsement: n/a
+    note: "Electronic Journal of Probability 27 (2022), doi:10.1214/22-EJP749; Project Euclid page https://projecteuclid.org/journals/electronic-journal-of-probability/volume-27/issue-none/Log-Sobolev-inequality-for-the-multislice-with-applications/10.1214/22-EJP749.short ; background on functional inequalities for slices."
+  - title: "Hypercontractivity on high dimensional expanders"
+    authors:
+      - "Mitali Bafna"
+      - "Max Hopkins"
+      - "Tali Kaufman"
+      - "Shachar Lovett"
+    id: "https://doi.org/10.1145/3519935.3520040"
+    type: paper
+    location: "https://doi.org/10.1145/3519935.3520040"
+    relationship: background
+    author_endorsement: n/a
+    note: "STOC 2022, doi:10.1145/3519935.3520040; background on hypercontractivity over high-dimensional expanders and slices."
+  - title: "Small-set expansion in the Johnson graph"
+    authors:
+      - "Subhash Khot"
+      - "Dor Minzer"
+      - "Dana Moshkovitz"
+      - "Muli Safra"
+    id: "https://doi.org/10.4086/toc.2025.v021a002"
+    type: paper
+    location: "https://theoryofcomputing.org/articles/v021a002/v021a002.pdf"
+    relationship: background
+    author_endorsement: n/a
+    note: "Theory of Computing 21(2) (2025), pp. 1-43, doi:10.4086/toc.2025.v021a002; background on global hypercontractivity in the Johnson scheme."
+  - title: "On the fourth moment condition for Rademacher chaos"
+    authors:
+      - "Christian Döbler"
+      - "Kai Krokowski"
+    id: "https://arxiv.org/abs/1706.00751"
+    type: paper
+    location: "https://arxiv.org/abs/1706.00751"
+    relationship: background
+    author_endorsement: n/a
+    note: "Ann. Inst. H. Poincaré Probab. Stat. 55(1) (2019), 61-97, doi:10.1214/17-AIHP876; background on fourth-moment bounds for quadratic forms in independent Rademacher variables."
+  - title: "Analysis of Boolean Functions"
+    authors:
+      - "Ryan O'Donnell"
+    id: "https://arxiv.org/abs/2105.10386"
+    type: book
+    location: "https://arxiv.org/abs/2105.10386"
+    relationship: background
+    author_endorsement: n/a
+    note: "arXiv:2105.10386 (2021), open-access electronic edition of the Cambridge University Press monograph; classical Bonami Lemma hypercontractivity baseline on the independent Boolean hypercube."
+  - title: "Algebraic bounds on standardized sample moments"
+    authors:
+      - "Jörgen Dalén"
+    id: "https://doi.org/10.1016/0167-7152(87)90005-8"
+    type: paper
+    location: "https://doi.org/10.1016/0167-7152(87)90005-8"
+    relationship: background
+    author_endorsement: n/a
+    note: "Statistics & Probability Letters 5(5) (1987), 329-331, doi:10.1016/0167-7152(87)90005-8; classical algebraic bounds on standardized finite-sample moments contextualizing the spectral residual E_Z."
+
+related_formalizations: []
+
+status:
+  scope: "Formalizes the complete sharp kurtosis inequality, positivity M_2 > 0, and iff equality classification for centered quadratic forms on the uniform balanced sign slice of length 2m for every integer m >= 4 across 3 compared declarations in pure-kernel Lean 4 (v4.35.0 + Mathlib v4.35.0). Zero sorry outside Challenge.lean's 3 specification placeholders, zero native_decide, standard axioms only."
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms: ["propext", "Classical.choice", "Quot.sound"]
+
+automation:
+  methods:
+    - method: agent
+      models: []
+      framework: "AI systems"
+      tool_setup: "Human-directed automated research and Lean 4 formalization workflow using AI systems paired with local Lean 4 kernel checking (lake build on Solution.lean and the implementation library, plus Verify.lean axiom checks on the implementation library, while Challenge.lean holds Palomar Comparator sorry placeholders; independent Palomar Comparator verification runs in the Palomar submission pipeline after submission); individual AI model names, versions, and session logs are not included in this archive."
+      cost:
+        wall_time: "not tracked"
+        spend_usd: "not tracked"
+        hardware: "cloud build"
+      prompting_notes: "The human maintainer built and operated the automated discovery and formalization pipeline; AI systems derived the proof, authored the standalone Lean 4 package, and performed automated statement-fidelity checks."
+  spend_usd: "not tracked"
+  notes: "Generated and checked by AI systems. No human mathematician has yet refereed the proof."
+
+fidelity:
+  divergences: "None; all 3 compared declarations in Challenge.lean formalize the full scope of the target statement for every integer m >= 4."
+
+review:
+  status: agent-reviewed
+  reviewers:
+    - "AI systems (automated statement-fidelity checks)"
+  notes: "An automated statement-fidelity review recorded in BalancedSliceKurtosis/fidelity.json mapped and compared every formal theorem statement (3/3) and every specification definition (6/6) in Challenge.lean against the informal mathematical statements, checking quantifiers, ranges, normalization, all 3 canonical hypothesis-satisfiability witnesses, all 10 flagged arithmetic/API footgun pairs, and all 12 affirmative/negative calibration tests in BalancedSliceKurtosis/Sanity.lean. Mechanically, the Lean 4.35.0 kernel checks the full build (Solution.lean and BalancedSliceKurtosis, comparator.json, Verify.lean axiom checks) with zero sorry outside Challenge.lean's 3 specification placeholders, zero native_decide, and standard axioms only. No human mathematician has yet refereed the proof."
+
+alignment:
+  namespace: "BalancedSliceKurtosis"
+  theorems:
+    - name: "extremalMoment_two_pos"
+      informal: "For every integer m >= 4, the extremal second moment M_2 is strictly positive."
+    - name: "balanced_slice_quadratic_kurtosis_le"
+      informal: "For every integer m >= 4 and every real centered quadratic form Q with E[Q(X)^2] > 0 on the uniform balanced sign slice of length 2m, E[Q(X)^4] / E[Q(X)^2]^2 <= M_4 / M_2^2."
+    - name: "balanced_slice_quadratic_kurtosis_eq_iff"
+      informal: "Under the same hypotheses, equality E[Q(X)^4] / E[Q(X)^2]^2 = M_4 / M_2^2 holds iff there exist a subset S of m coordinates and c != 0 such that Q(x) = c * ((sum_{i in S} x_i)^2 - m^2/(2m - 1)) for every x in the balanced sign slice."
