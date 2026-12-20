@@ -1,7 +1,7 @@
 {
   "title": "Sharp Kurtosis of Quadratic Forms on the Balanced Sign Slice (Lean 4 Formalization)",
   "upload_type": "software",
-  "description": "Standalone pure-kernel Lean 4 (v4.35.0 + Mathlib v4.35.0) formalization proving the sharp kurtosis upper bound E[Q(X)^4] / E[Q(X)^2]^2 <= M_4 / M_2^2 and exact equality characterization for centered quadratic forms Q on the uniform balanced sign slice of length 2m for every integer m >= 4. Includes Challenge.lean, Solution.lean, comparator.json, 6 proof modules, Verify.lean axiom audit, and Sanity.lean non-vacuity and calibration tests. Standard axioms only, zero sorry in proofs, zero native_decide. Generated and checked by AI systems. No human mathematician has yet refereed the proof.",
+  "description": "Standalone pure-kernel Lean 4 (v4.35.0 + Mathlib v4.35.0) formalization proving the sharp kurtosis upper bound E[Q(X)^4] / E[Q(X)^2]^2 <= M_4 / M_2^2 and exact equality characterization for centered quadratic forms Q on the uniform balanced sign slice of length 2m for every integer m >= 4. Includes Challenge.lean (holding the 3 intentional Palomar Comparator sorry placeholders), Solution.lean, comparator.json, 6 proof modules, Verify.lean axiom audit, and Sanity.lean hypothesis-satisfiability and calibration tests. Solution.lean and the proved BalancedSliceKurtosis library use zero sorry, zero native_decide, and standard axioms only. Generated and checked by AI systems. No human mathematician has yet refereed the proof.",
   "creators": [
     {
       "name": "Hughes, Tyler B.",
