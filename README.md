@@ -19,7 +19,7 @@ lake env lean BalancedSliceKurtosis/Verify.lean
 lake env lean BalancedSliceKurtosis/Sanity.lean
 ```
 
-All 3 compared declarations compile with zero `sorry` in proofs, zero `native_decide`, and standard axioms `{propext, Classical.choice, Quot.sound}` only.
+The zero-`sorry`, zero-`native_decide`, and standard-axiom (`{propext, Classical.choice, Quot.sound}` only) assurance applies to the 3 compared declarations proved in the library and re-exported by `Solution.lean`. `Challenge.lean` contains `sorry` placeholders for those same 3 theorem statements by design, as the Palomar Comparator interface requires; they are not proofs.
 
 ## Prior Work and Antecedents
 

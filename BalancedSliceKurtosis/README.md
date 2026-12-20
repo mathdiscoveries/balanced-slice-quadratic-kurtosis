@@ -11,6 +11,6 @@ Pure-kernel Lean 4 (`v4.35.0` + Mathlib `v4.35.0`) formalization of the sharp ku
 - `SpectralError.lean`: Spectral decomposition on $\mathbf{1}^\perp$, nonnegative pair-eigenvalue residual $E_Z$, single-exception characterization, extremal matrix $A_0(\sigma)$, and spectral rigidity $E_Z = 0 \implies A = c_0 A_0(\sigma)$.
 - `Main.lean`: Strictly positive weights $\alpha, \beta, \gamma, \delta > 0$ ($n = 2m \ge 8$), master fourth-moment identity, vanishing of all four errors on $A_0(\sigma)$, constant identification $4 V_4 C_n / V_2^2 = M_4 / M_2^2$, and the two headline compared theorems `balanced_slice_quadratic_kurtosis_le` and `balanced_slice_quadratic_kurtosis_eq_iff`.
 - `Verify.lean`: `#print axioms` audit for all 3 compared declarations and all public supporting lemmas (`55` declarations total).
-- `Sanity.lean`: 3 canonical hypothesis-satisfiability witnesses plus 12 affirmative and negative calibration tests covering all 6 public definitions.
+- `Sanity.lean`: 3 canonical hypothesis-satisfiability witnesses plus 12 affirmative and negative calibration tests covering the six specification definitions.
 
 Generated and checked by AI systems. No human mathematician has yet refereed the proof.
