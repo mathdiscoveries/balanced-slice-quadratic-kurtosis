@@ -11,19 +11,51 @@
       "summary": "standalone reader metadata export"
     },
     {
+      "path": "BalancedSliceKurtosis/Sanity.lean",
+      "source_sha256": "375eb06945986373bd814307d539b4ebabfe964e869f0a481f84645524ef9efa",
+      "source_lines": 229,
+      "reader_sha256": "375eb06945986373bd814307d539b4ebabfe964e869f0a481f84645524ef9efa",
+      "reader_lines": 229,
+      "summary": "Comments edited after the companion dossier was built; Lean code unchanged.",
+      "dossier_sha256": "38a8697250a546ab9dad308668768487355e2b971d31153ff9a05786923d36b2",
+      "dossier_code_sha256": "43aa09f24284732db5f56ba5f560ac81bf3d0e9e5326adfb64856a25d9e79ae8",
+      "dossier_doc_slots": [
+        [
+          7,
+          false,
+          "mod_doc"
+        ],
+        [
+          9,
+          false,
+          "mod_doc"
+        ],
+        [
+          120,
+          false,
+          "mod_doc"
+        ],
+        [
+          131,
+          false,
+          "mod_doc"
+        ]
+      ]
+    },
+    {
       "path": "BalancedSliceKurtosis/fidelity.json",
       "source_sha256": "0b2a834a5cdd333a47a42ccb154dc39498934227375a954e2232d75183ad2f65",
       "source_lines": 130,
-      "reader_sha256": "52ab215da102c5cebf8b233dcbef24584f0d987641a4b8f577daa0d4c64d1879",
-      "reader_lines": 94,
-      "summary": "standalone reader metadata export; reader prose normalized"
+      "reader_sha256": "9a611688b4ed913e42cf68129f4dda06ae5d8c7163f7062f374bef8d69219b26",
+      "reader_lines": 95,
+      "summary": "standalone reader metadata export; shipped source digests recomputed; reader prose normalized"
     },
     {
       "path": "BalancedSliceKurtosis/receipt.json",
-      "source_sha256": "74266ad2d46d32e4604706c3138e8a5022157cdb36b8dd4b9e3152b2dbdd78d3",
-      "source_lines": 1452,
-      "reader_sha256": "b06056b5543d85a074dba7aa220b0d66f65a85a733d3614353c6236485f5f45b",
-      "reader_lines": 1316,
+      "source_sha256": "98ec9ad017be5d16ca379c40b47b40c1a40c4af38ec3064fad48949576cb3f9b",
+      "source_lines": 1445,
+      "reader_sha256": "71b56304e8203640ce96f03a8bebe274caf251066dbab87e7384180260683926",
+      "reader_lines": 1317,
       "summary": "standalone reader metadata export"
     },
     {

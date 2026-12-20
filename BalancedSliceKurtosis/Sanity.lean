@@ -19,7 +19,7 @@ set_option autoImplicit false
 Named theorems only, with zero `sorry` and zero `native_decide`:
 1. One canonical hypothesis-satisfiability witness (`∃ ..., True`) for every compared theorem
    in `Challenge.lean` (3/3).
-2. Affirmative and negative (planted-mutant) calibration tests exercising every public
+2. Affirmative and negative calibration tests exercising every public
    specification definition in `Challenge.lean` (`balancedSlice`, `sliceExpect`,
    `centeredQuadForm`, `sliceBlockVal`, `extremalMoment`, `halfSliceQuad`).
 

@@ -3,7 +3,7 @@
   "discipline": "pure-math",
   "spec_module": "Challenge",
   "target": "BalancedSliceKurtosis",
-  "sources_sha256": "edc84ec90e58fe3fea5f030d4ab3f1e9cc185f468957d2c42b26defed230404b",
+  "sources_sha256": "89a04b06676d060584a8ff34be3292322d165abab9c79d7ffa46f2b309356d7a",
   "claims": [
     {
       "claim_id": "extremalMoment_two_pos",
@@ -90,5 +90,6 @@
       "kind": "division_operator",
       "justification": "Each balanced vector corresponds to its m positive positions. The cardinality is therefore C(2m,m) > 0. Casting it to ℝ before division gives each vector equal weight."
     }
-  ]
+  ],
+  "shipped_source_files": 9
 }
