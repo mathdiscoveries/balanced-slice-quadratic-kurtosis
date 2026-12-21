@@ -18,12 +18,12 @@ sources:
   - title: "Sharp kurtosis of quadratic forms on the balanced sign slice"
     authors:
       - "Tyler B. Hughes"
-    id: "https://mathdiscoveries.org/results/balanced-slice-quadratic-kurtosis"
+    id: "https://doi.org/10.5281/zenodo.25469168"
     type: paper
-    location: "https://mathdiscoveries.org/results/balanced-slice-quadratic-kurtosis"
+    location: "https://doi.org/10.5281/zenodo.25469168"
     relationship: formalizes
     author_endorsement: participated
-    note: "Standalone formalization archive proving the sharp kurtosis inequality and equality classification for m >= 4 (3 compared declarations). Generated and checked by AI systems. No human mathematician has yet refereed the proof."
+    note: "Standalone formalization archive proving the sharp kurtosis inequality and equality classification for m >= 4 (3 compared declarations). Generated and checked by AI systems. No human mathematician has yet refereed the proof. Companion page: https://mathdiscoveries.org/results/balanced-slice-quadratic-kurtosis."
   - title: "Orthogonal basis for functions over a slice of the Boolean hypercube"
     authors:
       - "Yuval Filmus"

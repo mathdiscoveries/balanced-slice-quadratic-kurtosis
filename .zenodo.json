@@ -11,6 +11,11 @@
   "license": "apache-2.0",
   "related_identifiers": [
     {
+      "identifier": "https://doi.org/10.5281/zenodo.25469168",
+      "relation": "isSupplementTo",
+      "resource_type": "publication-preprint"
+    },
+    {
       "identifier": "https://mathdiscoveries.org/results/balanced-slice-quadratic-kurtosis",
       "relation": "isSupplementTo",
       "scheme": "url"
