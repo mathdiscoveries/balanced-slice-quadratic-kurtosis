@@ -5,8 +5,6 @@ These are the programs of the paper, with the files they read and write. The Lea
 | Program | What it does | Named in | Time |
 | --- | --- | --- | --- |
 | `paper/compute.py` | Hermetic exact computation script for balanced-slice quadratic kurtosis. | Sections 1, 6, 8 | 5 s |
-| `paper/figures/fig_deficit_landscape.py` | Generate the error-weights and deficit-decomposition body figure. | not named in the text | 225 s |
-| `paper/figures/hero_balanced_slice_kurtosis.py` | Generate the publication-grade hero graphic for balanced-slice kurtosis. | not named in the text | 49 s |
 
 ## What rests on a program
 
@@ -14,8 +12,8 @@ The paper's list of its claims ties no statement to a program.
 
 ## How to run
 
-Go to the folder of a program and start it there with `python3`. The programs with a time were run so, in a fresh copy without their recorded output. They ended without an error and gave the recorded text files here again byte for byte. Pictures were not compared: they, their file sizes and their checksums depend on the drawing library.
-They need Python 3 and matplotlib, numpy.
+Go to the folder of a program and start it there with `python3`. The programs with a time were run so, in a fresh copy without their recorded output. They ended without an error and gave the recorded text files here again byte for byte.
+They need Python 3 and no other package.
 
 These files belong to the edition 2026-12-25-v4 of the paper.
 
